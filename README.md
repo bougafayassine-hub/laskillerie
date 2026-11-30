@@ -15,6 +15,7 @@ public/               dossier publié par Netlify
   yassine-bougafa.html  page auteur du formateur (EEAT)
   blog.html           liste des articles du blog
   blog/carte-refusee-meta-ads-maroc.html  article : carte refusée sur Meta Ads au Maroc
+  blog/glossaire-meta-ads-debutant.html  article : glossaire Meta Ads (36 termes, une ancre par terme)
   blog/modele-article.html  modèle d'article de blog (non indexé)
   assets/img/blog/    images des articles (captures en WebP, image de partage 1200 × 675 en JPG)
   robots.txt, sitemap.xml

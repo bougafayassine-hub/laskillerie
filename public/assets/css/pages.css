@@ -234,3 +234,18 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .post-card time{display:block;margin:0 0 6px;font-size:13px;color:var(--muted)}
 .post-card strong{display:block;font-family:Archivo,Inter,sans-serif;font-size:19px;font-weight:800;letter-spacing:-.01em;line-height:1.3}
 .legal .post-card p{margin:8px 0 0;font-size:14.5px;color:var(--text)}
+
+/* Glossaire : un terme = définition, image de la vie réelle, piège à éviter */
+.gloss{margin:0;padding:0}
+.gloss-item{scroll-margin-top:16px;padding:16px 0;border-top:1px solid var(--line-soft)}
+.gloss-item:first-child{border-top:0;padding-top:4px}
+.gloss dt{margin:0 0 4px;font-family:Archivo,Inter,sans-serif;font-weight:800;font-size:17px;line-height:1.35;color:var(--ink)}
+.gloss dt a{color:var(--ink)}
+.gloss dd{margin:0}
+.legal .gloss p{margin:0 0 6px}
+.legal .gloss .gloss-ex,.legal .gloss .gloss-trap{display:flex;gap:8px;align-items:flex-start;font-size:14.5px;line-height:1.55}
+.legal .gloss .gloss-ex{color:var(--muted)}
+.legal .gloss .gloss-trap{margin:0;padding:8px 12px;border-radius:10px;background:var(--tint)}
+.gloss-ic{flex:none;margin-top:3px}
+.gloss-ex .gloss-ic{color:var(--muted)}
+.gloss-trap .gloss-ic{color:#B4532F}
