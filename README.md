@@ -59,7 +59,7 @@ githack garde la page en cache quelques minutes : si une modification n'apparaî
 
 Avant la mise en ligne :
 
-- compléter les cases roses (adresse postale, prestataires de paiement / vidéo / emailing, numéro de déclaration CNDP, représentant UE éventuel, médiateur éventuel). Vendeur déjà renseigné : Yassine Bougafa (Y&N Growth), auto-entrepreneur, ICE, IF et taxe professionnelle, TVA non applicable, email contact@laskillerie.com ;
+- compléter les cases roses (prestataires de paiement / vidéo / emailing, numéro de déclaration CNDP, représentant UE éventuel, médiateur éventuel). Vendeur déjà renseigné : Yassine Bougafa (Y&N Growth), auto-entrepreneur, ICE, IF et taxe professionnelle, TVA non applicable, email contact@laskillerie.com, adresse 11, rue Hôpital Espagnol, 90000 Tanger ;
 - faire relire les deux documents par un juriste ;
 - déclarer les traitements auprès de la CNDP ;
 - l'email de confirmation de commande doit rappeler la demande d'accès immédiat et la perte du droit de rétractation (case cochée à l'inscription, article 9 des CGV) ;
