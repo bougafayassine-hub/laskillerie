@@ -16,6 +16,7 @@ public/               dossier publié par Netlify
   blog.html           liste des articles du blog
   blog/carte-refusee-meta-ads-maroc.html  article : carte refusée sur Meta Ads au Maroc
   blog/glossaire-meta-ads-debutant.html  article : glossaire Meta Ads (36 termes, une ancre par terme)
+  blog/metier-sans-diplome-qui-rapporte.html  article : métiers sans diplôme qui rapportent (salaires 2026)
   blog/modele-article.html  modèle d'article de blog (non indexé)
   assets/img/blog/    images des articles (captures en WebP, image de partage 1200 × 675 en JPG)
   robots.txt, sitemap.xml
@@ -109,6 +110,10 @@ Pages en `.html` à la racine (`/cgv.html`, `/yassine-bougafa.html`), articles d
 3. Remplir title, description, dates (publication et mise à jour), canonical, og:url et le JSON-LD ; passer `robots` à `index, follow, max-image-preview:large`.
 4. Ajouter l'adresse dans `sitemap.xml`, et un lien depuis la page Blog, la page de Yassine et au moins un autre article.
 5. Ajouter l'article en tête de la liste de `blog.html` et dans la section « Ses articles » de `yassine-bougafa.html`. Images de l'article : WebP dans `assets/img/blog/`.
+
+### Liens à ajouter quand un article sera publié
+
+- `blog/devenir-media-buyer-france.html` : dans `blog/metier-sans-diplome-qui-rapporte.html`, faire de « media buyer » (section 1, repère `À relier` dans le code) un lien vers cet article.
 
 ### Revue trimestrielle
 
