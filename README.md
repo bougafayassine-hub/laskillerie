@@ -104,7 +104,7 @@ Pages en `.html` à la racine (`/cgv.html`, `/yassine-bougafa.html`), articles d
 2. Partir d'une vraie question de client ; répondre dès la première phrase de chaque partie ; ajouter un cas client chiffré (avec accord) et les sources.
 3. Remplir title, description, dates (publication et mise à jour), canonical, og:url et le JSON-LD ; passer `robots` à `index, follow, max-image-preview:large`.
 4. Ajouter l'adresse dans `sitemap.xml`, et un lien depuis la page Blog, la page de Yassine et au moins un autre article.
-5. Au premier article : créer `blog.html` (liste des articles), remettre le lien « Blog » dans le menu de l'accueil et l'ajouter à `sitemap.xml`.
+5. Au premier article : créer `blog.html` (liste des articles) et l'ajouter à `sitemap.xml`. Les liens « Blog » du menu et du pied de page de l'accueil mènent provisoirement au modèle `blog/modele-article.html` : les faire pointer vers `blog.html`.
 
 ### Revue trimestrielle
 
