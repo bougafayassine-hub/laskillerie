@@ -220,3 +220,17 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .author-box{display:flex;gap:16px;align-items:flex-start;margin:26px 0 0;padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
 .author-box img{flex:none;width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:50% 28%}
 .legal .author-box p{margin:0 0 8px;font-size:14.5px}
+
+/* Images et illustrations dans les articles */
+.post-fig{margin:18px 0 20px;text-align:center}
+.post-fig img{display:block;max-width:min(320px,100%);height:auto;margin:0 auto;border-radius:16px;border:1px solid var(--line);background:var(--surface)}
+.post-svg svg{display:block;width:100%;margin:0 auto;color:var(--text)}
+
+/* Page Blog : liste des articles */
+.post-list{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:14px}
+.legal .post-list li{margin:0}
+.post-card{display:block;padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:var(--surface);text-decoration:none;color:var(--ink);transition:border-color .18s ease}
+.post-card:hover{border-color:var(--ink);color:var(--ink)}
+.post-card time{display:block;margin:0 0 6px;font-size:13px;color:var(--muted)}
+.post-card strong{display:block;font-family:Archivo,Inter,sans-serif;font-size:19px;font-weight:800;letter-spacing:-.01em;line-height:1.3}
+.legal .post-card p{margin:8px 0 0;font-size:14.5px;color:var(--text)}

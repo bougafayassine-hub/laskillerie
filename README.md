@@ -13,7 +13,10 @@ public/               dossier publié par Netlify
   confidentialite.html  politique de confidentialité (loi 09-08 / RGPD)
   mentions-legales.html mentions légales (éditeur, hébergeur)
   yassine-bougafa.html  page auteur du formateur (EEAT)
+  blog.html           liste des articles du blog
+  blog/carte-refusee-meta-ads-maroc.html  article : carte refusée sur Meta Ads au Maroc
   blog/modele-article.html  modèle d'article de blog (non indexé)
+  assets/img/blog/    images des articles (captures en WebP, image de partage 1200 × 675 en JPG)
   robots.txt, sitemap.xml
   assets/fonts/       polices hébergées sur le site (Inter, Archivo, Newsreader, licence OFL)
   assets/img/partage-la-skillerie.jpg  image de partage 1200 × 675
@@ -104,7 +107,7 @@ Pages en `.html` à la racine (`/cgv.html`, `/yassine-bougafa.html`), articles d
 2. Partir d'une vraie question de client ; répondre dès la première phrase de chaque partie ; ajouter un cas client chiffré (avec accord) et les sources.
 3. Remplir title, description, dates (publication et mise à jour), canonical, og:url et le JSON-LD ; passer `robots` à `index, follow, max-image-preview:large`.
 4. Ajouter l'adresse dans `sitemap.xml`, et un lien depuis la page Blog, la page de Yassine et au moins un autre article.
-5. Au premier article : créer `blog.html` (liste des articles) et l'ajouter à `sitemap.xml`. Les liens « Blog » du menu et du pied de page de l'accueil mènent provisoirement au modèle `blog/modele-article.html` : les faire pointer vers `blog.html`.
+5. Ajouter l'article en tête de la liste de `blog.html` et dans la section « Ses articles » de `yassine-bougafa.html`. Images de l'article : WebP dans `assets/img/blog/`.
 
 ### Revue trimestrielle
 
