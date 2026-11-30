@@ -173,3 +173,50 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .formbox{margin:10px 0 14px;padding:16px 18px;border:1.5px dashed #CDBFA8;border-radius:14px;background:var(--surface)}
 .formbox p{margin:0 0 10px;font-size:14.5px}
 .to-top{display:inline-flex;align-items:center;gap:6px;margin:26px 0 0;font-size:14px;font-weight:500;color:var(--muted)}
+
+/* Fil d'Ariane (pages secondaires) */
+.crumbs{margin:18px 0 0;font-size:13px;color:var(--muted)}
+.crumbs ol{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0}
+.crumbs li{display:flex;align-items:center;gap:6px;margin:0;font-size:13px;color:var(--muted)}
+.crumbs li+li::before{content:"›";color:#B8AE9E}
+.crumbs a{color:var(--muted);text-decoration:none}
+.crumbs a:hover{color:var(--ink);text-decoration:underline}
+.crumbs [aria-current]{color:var(--ink);font-weight:500}
+
+/* Lien d'évitement */
+.skip{position:absolute;left:12px;top:-80px;z-index:100;padding:10px 16px;border-radius:10px;background:var(--ink);color:#fff;font-weight:600;font-size:14px;text-decoration:none}
+.skip:focus{top:12px;color:#fff}
+
+/* Page auteur (yassine-bougafa.html) */
+.prof-hero{display:grid;grid-template-columns:190px minmax(0,1fr);gap:28px;align-items:center;margin:20px 0 6px}
+.prof-hero img{width:190px;height:190px;border-radius:50%;object-fit:cover;object-position:50% 28%;border:5px solid var(--accent);background:var(--chip)}
+.prof-role{margin:2px 0 6px;font-size:17px;font-weight:500;line-height:1.5;color:var(--text)}
+.prof-loc{display:inline-flex;align-items:center;gap:6px;margin:0;font-size:14px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0;padding:0;list-style:none}
+.legal .chips li{margin:0;padding:6px 12px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-size:13.5px;font-weight:600;line-height:1.4;color:var(--ink)}
+.socials{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 0}
+.socials a{display:inline-flex;align-items:center;gap:7px;min-height:42px;padding:8px 14px;box-sizing:border-box;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:14px;font-weight:600;color:var(--ink);text-decoration:none}
+.socials a:hover{border-color:var(--ink);color:var(--ink)}
+@media (max-width:640px){.prof-hero{grid-template-columns:minmax(0,1fr);gap:16px}.prof-hero img{width:120px;height:120px}}
+.timeline{list-style:none;margin:0 0 12px;padding:0 0 0 2px;border-left:2px solid var(--line)}
+.legal .timeline li{position:relative;margin:0 0 18px;padding:0 0 0 22px}
+.timeline li::before{content:"";position:absolute;left:-8px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:2px solid var(--bg)}
+.timeline b{display:block;font-size:12.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--accent-ink)}
+
+/* Encadré « En bref » (page auteur, articles) */
+.summary{margin:18px 0;padding:16px 18px 6px;border-radius:14px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent)}
+.summary>p:first-child{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+
+/* Appel à l'action en bas de page */
+.cta-box{margin:26px 0 8px;padding:20px 22px;border-radius:16px;background:var(--d-bg);display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between}
+.legal .cta-box p{margin:0;color:var(--d-text)}
+.legal .cta-box strong{display:block;margin-bottom:2px;font-size:17px;color:var(--d-ink)}
+.cta-box .btn{flex:none}
+
+/* Articles du blog */
+.byline{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 18px;font-size:14px;color:var(--muted)}
+.byline img{width:36px;height:36px;border-radius:50%;object-fit:cover;object-position:50% 28%}
+.byline a{color:var(--ink);font-weight:600}
+.author-box{display:flex;gap:16px;align-items:flex-start;margin:26px 0 0;padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.author-box img{flex:none;width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:50% 28%}
+.legal .author-box p{margin:0 0 8px;font-size:14.5px}

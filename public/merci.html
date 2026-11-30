@@ -10,12 +10,13 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/archivo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/fonts.css">
 <link rel="stylesheet" href="assets/css/pages.css">
 </head>
 <body>
+<a class="skip" href="#contenu">Aller au contenu</a>
 
 <header class="top">
 <div class="wrap">
@@ -23,7 +24,7 @@
 </div>
 </header>
 
-<main class="wrap">
+<main class="wrap" id="contenu">
 
 <p class="preview" id="m-preview" hidden>Aperçu : le paiement n'est pas encore branché. Après un vrai paiement, l'élève arrive directement sur cette page.</p>
 
@@ -61,7 +62,7 @@
 <footer class="foot">
 <div class="wrap">
 <span>© 2026 Y&amp;N Growth. Tous droits réservés.</span>
-<nav aria-label="Informations légales"><a href="index.html#mentions">Mentions légales</a><a href="cgv.html">CGV</a><a href="confidentialite.html">Confidentialité</a></nav>
+<nav aria-label="Informations légales"><a href="mentions-legales.html">Mentions légales</a><a href="cgv.html">CGV</a><a href="confidentialite.html">Confidentialité</a></nav>
 </div>
 </footer>
 

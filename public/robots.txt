@@ -1,2 +1,30 @@
+# Politique d'accès des robots — laskillerie.com
+# Revue trimestrielle : vérifier les noms des robots dans la documentation officielle
+# de chaque éditeur (OpenAI, Anthropic, Perplexity, Google, Apple, Meta, Common Crawl).
+# Les pages inscription.html et merci.html restent accessibles aux robots pour qu'ils
+# lisent leur balise « noindex » : ne pas les bloquer ici.
+
+# 1. Recherche classique (Googlebot, Bingbot…) : autorisée
 User-agent: *
 Allow: /
+
+# 2. Recherche par IA et assistants qui citent leurs sources : autorisés
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+Allow: /
+
+# 3. Entraînement des modèles d'IA : autorisé (choix du propriétaire du site).
+#    Pour refuser, remplacer « Allow: / » par « Disallow: / » dans ce groupe.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Meta-ExternalAgent
+Allow: /
+
+Sitemap: https://laskillerie.com/sitemap.xml

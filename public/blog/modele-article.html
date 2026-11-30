@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--
+  MODÈLE D'ARTICLE — à dupliquer pour chaque article (blog/nom-de-l-article.html).
+  À la publication :
+  1. remplacer toutes les cases [entre crochets] et les cases roses ;
+  2. passer la balise robots à « index, follow, max-image-preview:large » ;
+  3. renseigner l'adresse définitive dans canonical, og:url, mainEntityOfPage et le fil d'Ariane ;
+  4. ajouter l'article dans sitemap.xml (avec sa date) et le relier depuis la page Blog et la page de Yassine.
+  Voir la checklist « Publier un article » dans le README.
+-->
+<title>[Titre de l'article, 50 à 60 caractères] | La Skillerie</title>
+<meta name="description" content="[Résumé de l'article en une ou deux phrases : le problème et la réponse. Environ 150 caractères.]">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://laskillerie.com/blog/[nom-de-l-article].html">
+<meta name="theme-color" content="#FBF8F3">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="La Skillerie">
+<meta property="og:url" content="https://laskillerie.com/blog/[nom-de-l-article].html">
+<meta property="og:title" content="[Titre de l'article]">
+<meta property="og:description" content="[Résumé court]">
+<meta property="og:image" content="https://laskillerie.com/assets/img/partage-la-skillerie.jpg">
+<meta property="article:published_time" content="[AAAA-MM-JJ]">
+<meta property="article:modified_time" content="[AAAA-MM-JJ]">
+<meta property="article:author" content="https://laskillerie.com/yassine-bougafa.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/archivo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/pages.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BlogPosting",
+   "@id": "https://laskillerie.com/blog/[nom-de-l-article].html#article",
+   "headline": "[Titre de l'article]",
+   "description": "[Résumé court]",
+   "image": "https://laskillerie.com/assets/img/partage-la-skillerie.jpg",
+   "datePublished": "[AAAA-MM-JJ]",
+   "dateModified": "[AAAA-MM-JJ]",
+   "inLanguage": "fr",
+   "mainEntityOfPage": "https://laskillerie.com/blog/[nom-de-l-article].html",
+   "author": {"@id": "https://laskillerie.com/yassine-bougafa.html#personne", "@type": "Person", "name": "Yassine Bougafa", "url": "https://laskillerie.com/yassine-bougafa.html"},
+   "publisher": {"@id": "https://laskillerie.com/#organisation", "@type": "Organization", "name": "La Skillerie", "logo": {"@type": "ImageObject", "url": "https://laskillerie.com/assets/img/la-skillerie-logo.png"}}
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://laskillerie.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://laskillerie.com/blog.html"},
+    {"@type": "ListItem", "position": 3, "name": "[Titre court]", "item": "https://laskillerie.com/blog/[nom-de-l-article].html"}
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="top" id="haut">
+<div class="wrap">
+<a class="brand" href="../index.html" aria-label="La Skillerie, page d'accueil"><span class="mono" aria-hidden="true">S</span><span class="word">La Skillerie</span></a>
+<a class="btn" href="../index.html#programme" style="min-height: 40px; padding: 9px 16px; font-size: 14px;">Voir la formation</a>
+</div>
+</header>
+
+<main class="wrap" id="contenu">
+<nav class="crumbs" aria-label="Fil d'Ariane"><ol><li><a href="../index.html">Accueil</a></li><li><a href="../blog.html">Blog</a></li><li><span aria-current="page"><span class="ph">[Titre court]</span></span></li></ol></nav>
+
+<article class="legal">
+<p class="draft">Modèle d'article (non indexé). Dupliquer ce fichier pour chaque article ; voir les consignes en haut du code.</p>
+
+<h1 class="legal-h"><span class="ph">[Titre de l'article : le problème tel que le client le formule, par exemple « Pourquoi mes pubs Meta dépensent sans vendre ? »]</span></h1>
+<p class="legal-intro"><span class="ph">[Chapeau de 2 ou 3 phrases : qui rencontre ce problème, ce que l'article apporte, et la réponse courte.]</span></p>
+
+<div class="byline">
+<img src="../assets/img/yassine-bougafa-200.webp" width="200" height="200" alt="">
+<span>Par <a href="../yassine-bougafa.html">Yassine Bougafa</a>, expert Meta Ads</span>
+<span>Publié le <time datetime="[AAAA-MM-JJ]"><span class="ph">[JJ mois AAAA]</span></time> · Mis à jour le <time datetime="[AAAA-MM-JJ]"><span class="ph">[JJ mois AAAA]</span></time></span>
+</div>
+
+<div class="summary">
+<p>En bref</p>
+<ul>
+<li><span class="ph">[Point clé 1 : une phrase complète, compréhensible seule]</span></li>
+<li><span class="ph">[Point clé 2]</span></li>
+<li><span class="ph">[Point clé 3]</span></li>
+</ul>
+</div>
+
+<nav class="toc" aria-label="Sommaire">
+<p>Sommaire</p>
+<ol>
+<li><a href="#partie-1"><span class="ph">[Question 1]</span></a></li>
+<li><a href="#partie-2"><span class="ph">[Question 2]</span></a></li>
+<li><a href="#cas-client">Un cas client</a></li>
+<li><a href="#sources">Sources</a></li>
+</ol>
+</nav>
+
+<section id="partie-1">
+<h2><span class="ph">[Question 1, formulée comme le lecteur la pose]</span></h2>
+<p><span class="ph">[Première phrase : reprendre la question et y répondre directement. Puis expliquer avec des mots simples, un exemple concret et les noms exacts des outils (Gestionnaire de publicités, Advantage+, API Conversions…).]</span></p>
+</section>
+
+<section id="partie-2">
+<h2><span class="ph">[Question 2]</span></h2>
+<p><span class="ph">[Même principe : réponse directe d'abord, puis détails, étapes ou tableau comparatif si utile.]</span></p>
+</section>
+
+<section id="cas-client">
+<h2>Un cas client</h2>
+<p><span class="ph">[Avec l'accord du client : secteur, ville, situation de départ, ce qui a été changé, résultat chiffré et durée. C'est cette expérience de terrain, qu'on ne trouve nulle part ailleurs, qui fait la valeur de l'article.]</span></p>
+</section>
+
+<section id="sources">
+<h2>Sources</h2>
+<ul>
+<li><span class="ph">[Documentation officielle Meta citée, avec lien]</span></li>
+<li><span class="ph">[Étude ou donnée chiffrée citée, avec lien et date]</span></li>
+</ul>
+
+<div class="author-box">
+<img src="../assets/img/yassine-bougafa-200.webp" width="200" height="200" alt="Yassine Bougafa">
+<div>
+<p><strong>Yassine Bougafa</strong>, expert Meta Ads et cofondateur de l'agence Y&amp;N Growth. Il gère des campagnes Facebook et Instagram pour des clients au Maroc et en France depuis plus de 7 ans.</p>
+<p><a href="../yassine-bougafa.html">Son parcours</a> · <a href="https://www.linkedin.com/in/yassine-bougafa-11922417b/" rel="noopener" target="_blank">LinkedIn</a> · <a href="https://www.instagram.com/yass2ads/" rel="noopener" target="_blank">Instagram</a></p>
+</div>
+</div>
+
+<div class="cta-box">
+<p><strong>Apprendre Meta Ads pas à pas</strong>La formation La Skillerie, en vidéo et à votre rythme.</p>
+<a class="btn" href="../index.html#programme">Voir le programme</a>
+</div>
+
+<h2 style="margin-top: 28px;">À lire aussi</h2>
+<ul>
+<li><a href="#"><span class="ph">[Article lié 1]</span></a></li>
+<li><a href="#"><span class="ph">[Article lié 2]</span></a></li>
+</ul>
+</section>
+</article>
+</main>
+
+<footer class="foot">
+<div class="wrap">
+<span>© 2026 Y&amp;N Growth. Tous droits réservés.</span>
+<nav aria-label="Informations légales"><a href="../mentions-legales.html">Mentions légales</a><a href="../cgv.html">CGV</a><a href="../confidentialite.html">Confidentialité</a></nav>
+</div>
+</footer>
+
+</body>
+</html>

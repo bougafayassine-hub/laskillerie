@@ -18,6 +18,13 @@
   [headers.values]
     Cache-Control = "public, max-age=604800"
 
+# Polices hébergées sur le site : gardées 1 an en cache (nom de fichier à changer si la police change).
+[[headers]]
+  for = "/assets/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+    Access-Control-Allow-Origin = "*"
+
 # Avant le lancement, tant que les cases roses (témoignages, liens à compléter) sont visibles :
 # décommentez les 4 lignes ci-dessous pour que Google n'indexe pas encore le site.
 # [[headers]]

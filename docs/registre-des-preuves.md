@@ -1,0 +1,27 @@
+# Registre des preuves — La Skillerie
+
+Chaque chiffre ou affirmation forte publié sur le site doit figurer ici, avec **une seule formulation approuvée**, sa preuve et la date de vérification. Quand une affirmation est répétée (accueil, page auteur, données structurées, image de partage, articles), on reprend exactement la formulation approuvée.
+
+Ce fichier n'est pas publié (il est hors du dossier `public/`).
+
+| # | Formulation approuvée | Où elle apparaît | Preuve à conserver | Vérifiée le | Statut |
+|---|---|---|---|---|---|
+| 1 | plus de 7 ans d'expérience en Meta Ads | Accueil (hero, « Ce qui fait la différence », formateur), page auteur, image de partage, encadré auteur des articles | Captures du gestionnaire de publicités (comptes les plus anciens), historique | | À valider : le site dit aussi « 7 ans en e-commerce et en Meta Ads ». Choisir une seule formulation. |
+| 2 | plus de 100 clients accompagnés en 9 mois (Y&N Growth) | Accueil (hero, « Ce qui fait la différence », formateur), page auteur | Liste des clients ou factures sur la période, avec les dates de début et de fin des 9 mois | | À documenter |
+| 3 | plus de 280 campagnes gérées | Badge du hero, carte agence, page auteur | Export des campagnes des comptes gérés | | À documenter |
+| 4 | plus de 30 sites créés | Carte agence, page auteur | Liste des sites livrés | | À documenter |
+| 5 | deux boutiques en ligne, 20 000 € de chiffre d'affaires mensuel entre 2017 et 2019 | Formateur, page auteur | Relevés Shopify ou bancaires | | À documenter |
+| 6 | 4,9/5 sur Trustpilot | Badge du hero | Profil Trustpilot réel, note et nombre d'avis | | **Ne pas publier** tant que la note n'est pas réelle |
+| 7 | 22,8 M de personnes atteignables avec une pub Facebook au Maroc ; 15,1 M sur Instagram ; 92 % d'internautes (35,5 M) | « Pourquoi Meta Ads » | DataReportal, « Digital 2026: Morocco » (lien à ajouter dans le registre) | | Vérifier les chiffres et la date du rapport |
+| 8 | La seule formation Meta Ads au Maroc qui vous conseille aussi sur votre site | « Ce qui fait la différence » | Veille des formations concurrentes au Maroc | | Affirmation difficile à prouver : à vérifier ou à adoucir |
+| 9 | Créée par une agence Meta Ads | Badge du hero | — | | Formulation retenue (sans logo Meta, sans « agence Meta ») |
+
+## Faits d'identité (à garder identiques partout : site, données structurées, LinkedIn, Instagram)
+
+- Marque : La Skillerie — site : https://laskillerie.com
+- Vendeur : Yassine Bougafa (Y&N Growth), auto-entrepreneur — ICE 004085486000084 — IF 74528910 — TP 50425109
+- Adresse : 11, rue Hôpital Espagnol, 90000 Tanger, Maroc
+- Email : contact@laskillerie.com — Téléphone : +212 6 63 49 40 19
+- Formateur : Yassine Bougafa, expert Meta Ads, cofondateur de l'agence Y&N Growth (https://yngrowth.com)
+- Profils : https://www.linkedin.com/in/yassine-bougafa-11922417b/ — https://www.instagram.com/yass2ads/
+- Prix : 900 DH, paiement unique, accès à vie

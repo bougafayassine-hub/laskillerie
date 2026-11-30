@@ -11,6 +11,13 @@ public/               dossier publié par Netlify
   merci.html          page de remerciement après paiement (avec l'encart « site par Y&N Growth »)
   cgv.html            conditions générales de vente (Maroc / Union européenne)
   confidentialite.html  politique de confidentialité (loi 09-08 / RGPD)
+  mentions-legales.html mentions légales (éditeur, hébergeur)
+  yassine-bougafa.html  page auteur du formateur (EEAT)
+  blog/modele-article.html  modèle d'article de blog (non indexé)
+  robots.txt, sitemap.xml
+  assets/fonts/       polices hébergées sur le site (Inter, Archivo, Newsreader, licence OFL)
+  assets/img/partage-la-skillerie.jpg  image de partage 1200 × 675
+docs/registre-des-preuves.md  chiffres et affirmations du site, avec leurs preuves (non publié)
   assets/css/pages.css  styles communs à inscription.html et merci.html
   404.html            page affichée pour une adresse inexistante
   robots.txt
@@ -65,10 +72,48 @@ Avant la mise en ligne :
 - l'email de confirmation de commande doit rappeler la demande d'accès immédiat et la perte du droit de rétractation (case cochée à l'inscription, article 9 des CGV) ;
 - retirer le bandeau rose « Document à finaliser » en haut des deux pages.
 
+## SEO et GEO (standard « SEO and GEO Website Build Standard 2027 »)
+
+Déjà en place : balises canonical, title, description, Open Graph et image de partage sur chaque page indexable ; `max-image-preview:large` ; données structurées JSON-LD (Organization, WebSite, WebPage, Course et Person sur l'accueil, ProfilePage sur la page auteur, BreadcrumbList sur les pages secondaires) ; `robots.txt` avec une politique par type de robot d'IA ; `sitemap.xml` ; balise `<main>`, lien « Aller au contenu » et bouton pause des avis (accessibilité) ; polices hébergées sur le site ; page auteur et mentions légales.
+
+### Conventions d'adresses
+
+Pages en `.html` à la racine (`/cgv.html`, `/yassine-bougafa.html`), articles dans `/blog/nom-de-l-article.html`, en minuscules et avec des tirets. Ne plus changer une adresse publiée ; sinon, prévoir une redirection 301 dans `netlify.toml`.
+
+### Réglages Netlify au lancement
+
+1. **Domaine principal** : `laskillerie.com` (sans www). Le www et l'adresse `…netlify.app` redirigent alors automatiquement vers lui. Toutes les balises canonical pointent vers `https://laskillerie.com/`.
+2. **Pretty URLs** désactivé (Site configuration > Build & deploy > Post processing), pour que les adresses en `.html` restent celles des balises canonical.
+3. HTTPS actif (certificat automatique).
+4. Retirer le bloc `noindex` de `netlify.toml` s'il a été activé avant le lancement.
+
+### Contrôles avant et après lancement
+
+- [ ] Aucune case rose visible sur les pages indexables (accueil, page auteur, CGV, confidentialité, mentions légales).
+- [ ] Chaque chiffre du site est validé dans `docs/registre-des-preuves.md` (la note Trustpilot en particulier).
+- [ ] Google Search Console et Bing Webmaster Tools : propriété vérifiée, `sitemap.xml` envoyé.
+- [ ] Test des résultats enrichis de Google et validateur schema.org sur l'accueil et la page auteur.
+- [ ] Partage du lien testé sur LinkedIn (Post Inspector), Facebook (outil de débogage) et WhatsApp.
+- [ ] Core Web Vitals mesurés (PageSpeed Insights) sur mobile : LCP ≤ 2,5 s, INP ≤ 200 ms, CLS ≤ 0,1.
+- [ ] Événements de conversion vérifiés : envoi du formulaire d'inscription, paiement, clic WhatsApp, prise de rendez-vous.
+- [ ] À 7, 30 et 90 jours : erreurs d'exploration, pages indexées, requêtes et conversions dans Search Console.
+
+### Publier un article de blog
+
+1. Dupliquer `blog/modele-article.html` en `blog/nom-de-l-article.html`.
+2. Partir d'une vraie question de client ; répondre dès la première phrase de chaque partie ; ajouter un cas client chiffré (avec accord) et les sources.
+3. Remplir title, description, dates (publication et mise à jour), canonical, og:url et le JSON-LD ; passer `robots` à `index, follow, max-image-preview:large`.
+4. Ajouter l'adresse dans `sitemap.xml`, et un lien depuis la page Blog, la page de Yassine et au moins un autre article.
+5. Au premier article : créer `blog.html` (liste des articles), remettre le lien « Blog » dans le menu de l'accueil et l'ajouter à `sitemap.xml`.
+
+### Revue trimestrielle
+
+Noms des robots d'IA dans `robots.txt`, chiffres du registre des preuves, dates « mis à jour » des articles, et présence de La Skillerie dans les réponses de ChatGPT, Perplexity, Gemini et des aperçus IA de Google (liste fixe de questions, voir le rapport SEO).
+
 ## À compléter avant le lancement
 
 - **Les cases roses** : témoignages, note Trustpilot, durées et nombre de vidéos, `[mois année]`, `[moyen de paiement]`, `[15 minutes]`, `[WhatsApp]`, etc.
-- **Les liens provisoires** (`href="#…"`) : `#calendly`, `#whatsapp` (aussi sur `merci.html`), `#trustpilot`, `#video`, `#espace-eleve` (aussi sur `merci.html`), `#attestation`, `#journal`, `#blog`, `#mentions`.
+- **Les liens provisoires** (`href="#…"`) : `#calendly`, `#whatsapp` (aussi sur `merci.html`), `#trustpilot` (badge et « Tous les avis » du hero), `#video`, `#espace-eleve` (aussi sur `merci.html`), `#attestation`, `#journal`.
 - **Le domaine** : dans `index.html`, décommenter les balises `canonical` et `og:url` et y mettre l'adresse définitive.
 - **Indexation** : tant que des cases roses sont visibles, on peut activer le bloc `noindex` prévu en bas de `netlify.toml`.
 
