@@ -9,6 +9,8 @@ public/               dossier publié par Netlify
   index.html          la page de vente (styles et script inclus dans le fichier)
   inscription.html    coordonnées avant paiement (tous les boutons « Démarrer » y mènent)
   merci.html          page de remerciement après paiement (avec l'encart « site par Y&N Growth »)
+  cgv.html            conditions générales de vente (Maroc / Union européenne)
+  confidentialite.html  politique de confidentialité (loi 09-08 / RGPD)
   assets/css/pages.css  styles communs à inscription.html et merci.html
   404.html            page affichée pour une adresse inexistante
   robots.txt
@@ -51,10 +53,22 @@ Netlify ne redéploie le site que pour un push sur `main`. Pour voir une modific
 
 githack garde la page en cache quelques minutes : si une modification n'apparaît pas, attendre un peu ou utiliser le lien avec l'identifiant du commit. Ne pas ouvrir de pull request tant qu'on teste si les « Deploy Previews » sont activées dans Netlify : chaque pull request déclenche alors un déploiement.
 
+## Pages légales
+
+`cgv.html` et `confidentialite.html` sont accessibles depuis le pied de page de toutes les pages et depuis la case « J'accepte les CGV » de l'inscription. Chaque fois qu'une règle diffère, un encadré « Maroc » et un encadré « Union européenne » présentent les deux régimes.
+
+Avant la mise en ligne :
+
+- compléter les cases roses (forme juridique, RC, ICE, IF, adresse, emails, prestataires, numéro de déclaration CNDP, représentant UE éventuel, médiateur éventuel) ;
+- faire relire les deux documents par un juriste ;
+- déclarer les traitements auprès de la CNDP ;
+- l'email de confirmation de commande doit rappeler la demande d'accès immédiat et la perte du droit de rétractation (case cochée à l'inscription, article 9 des CGV) ;
+- retirer le bandeau rose « Document à finaliser » en haut des deux pages.
+
 ## À compléter avant le lancement
 
 - **Les cases roses** : témoignages, note Trustpilot, durées et nombre de vidéos, `[mois année]`, `[moyen de paiement]`, `[15 minutes]`, `[email]`, `[WhatsApp]`, etc.
-- **Les liens provisoires** (`href="#…"`) : `#calendly`, `#whatsapp` (aussi sur `merci.html`), `#trustpilot`, `#video`, `#video-temoignage`, `#espace-eleve` (aussi sur `merci.html`), `#attestation`, `#journal`, `#blog`, `#mentions`, `#cgv`, `#confidentialite`.
+- **Les liens provisoires** (`href="#…"`) : `#calendly`, `#whatsapp` (aussi sur `merci.html`), `#trustpilot`, `#video`, `#video-temoignage`, `#espace-eleve` (aussi sur `merci.html`), `#attestation`, `#journal`, `#blog`, `#mentions`.
 - **Le domaine** : dans `index.html`, décommenter les balises `canonical` et `og:url` et y mettre l'adresse définitive.
 - **Indexation** : tant que des cases roses sont visibles, on peut activer le bloc `noindex` prévu en bas de `netlify.toml`.
 

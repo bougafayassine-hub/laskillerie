@@ -85,8 +85,10 @@
 </div>
 
 <div class="cgv">
-<label class="check"><input type="checkbox" id="f-cgv" name="cgv" value="acceptées" required aria-describedby="e-cgv"><span>J'accepte les <a href="index.html#cgv">conditions générales de vente</a> et la <a href="index.html#confidentialite">politique de confidentialité</a>.</span></label>
+<label class="check"><input type="checkbox" id="f-cgv" name="cgv" value="acceptées" required aria-describedby="e-cgv"><span>J'accepte les <a href="cgv.html" target="_blank" rel="noopener">conditions générales de vente</a> et la <a href="confidentialite.html" target="_blank" rel="noopener">politique de confidentialité</a>.</span></label>
 <p class="err" id="e-cgv"></p>
+<label class="check" style="margin-top: 10px;"><input type="checkbox" id="f-acces" name="acces_immediat" value="demandé, renonciation au droit de rétractation reconnue" required aria-describedby="e-acces"><span>Je demande l'accès immédiat à la formation et je reconnais perdre mon droit de rétractation dès que mon accès est ouvert (<a href="cgv.html#retractation" target="_blank" rel="noopener">article 9 des CGV</a>).</span></label>
+<p class="err" id="e-acces"></p>
 </div>
 
 <button class="btn btn-block" type="submit" id="b-go"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"></rect><path d="M8 10V7a4 4 0 018 0v3"></path></svg><span id="b-go-t">Passer au paiement · 900&#160;DH</span></button>
@@ -117,7 +119,7 @@
 <footer class="foot">
 <div class="wrap">
 <span>© 2026 Y&amp;N Growth. Tous droits réservés.</span>
-<nav aria-label="Informations légales"><a href="index.html#mentions">Mentions légales</a><a href="index.html#cgv">CGV</a><a href="index.html#confidentialite">Confidentialité</a></nav>
+<nav aria-label="Informations légales"><a href="index.html#mentions">Mentions légales</a><a href="cgv.html">CGV</a><a href="confidentialite.html">Confidentialité</a></nav>
 </div>
 </footer>
 
@@ -212,6 +214,7 @@ var CODES = { META10: 10 };
     el.addEventListener("input", function () { if (el.getAttribute("aria-invalid") === "true") check(name); });
   });
   form.elements.cgv.addEventListener("change", function () { if (this.checked) document.getElementById("e-cgv").textContent = ""; });
+  form.elements.acces_immediat.addEventListener("change", function () { if (this.checked) document.getElementById("e-acces").textContent = ""; });
 
   function save() {
     try {
@@ -230,6 +233,10 @@ var CODES = { META10: 10 };
     if (!form.elements.cgv.checked) {
       document.getElementById("e-cgv").textContent = "Cochez cette case pour continuer.";
       if (!firstBad) firstBad = form.elements.cgv;
+    }
+    if (!form.elements.acces_immediat.checked) {
+      document.getElementById("e-acces").textContent = "Cochez cette case pour accéder à la formation dès le paiement.";
+      if (!firstBad) firstBad = form.elements.acces_immediat;
     }
     if (code.value.trim() && !applyCode(false) && !firstBad) firstBad = code;
     if (firstBad) { firstBad.focus(); return; }
