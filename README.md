@@ -59,7 +59,7 @@ githack garde la page en cache quelques minutes : si une modification n'apparaî
 
 Avant la mise en ligne :
 
-- compléter les cases roses (adresse, emails, prestataires de paiement / vidéo / emailing, numéro de déclaration CNDP, représentant UE éventuel, médiateur éventuel). Vendeur déjà renseigné : Yassine Bougafa (Y&N Growth), auto-entrepreneur, ICE, IF et taxe professionnelle, TVA non applicable ;
+- compléter les cases roses (adresse postale, prestataires de paiement / vidéo / emailing, numéro de déclaration CNDP, représentant UE éventuel, médiateur éventuel). Vendeur déjà renseigné : Yassine Bougafa (Y&N Growth), auto-entrepreneur, ICE, IF et taxe professionnelle, TVA non applicable, email contact@laskillerie.com ;
 - faire relire les deux documents par un juriste ;
 - déclarer les traitements auprès de la CNDP ;
 - l'email de confirmation de commande doit rappeler la demande d'accès immédiat et la perte du droit de rétractation (case cochée à l'inscription, article 9 des CGV) ;
@@ -67,7 +67,7 @@ Avant la mise en ligne :
 
 ## À compléter avant le lancement
 
-- **Les cases roses** : témoignages, note Trustpilot, durées et nombre de vidéos, `[mois année]`, `[moyen de paiement]`, `[15 minutes]`, `[email]`, `[WhatsApp]`, etc.
+- **Les cases roses** : témoignages, note Trustpilot, durées et nombre de vidéos, `[mois année]`, `[moyen de paiement]`, `[15 minutes]`, `[WhatsApp]`, etc.
 - **Les liens provisoires** (`href="#…"`) : `#calendly`, `#whatsapp` (aussi sur `merci.html`), `#trustpilot`, `#video`, `#video-temoignage`, `#espace-eleve` (aussi sur `merci.html`), `#attestation`, `#journal`, `#blog`, `#mentions`.
 - **Le domaine** : dans `index.html`, décommenter les balises `canonical` et `og:url` et y mettre l'adresse définitive.
 - **Indexation** : tant que des cases roses sont visibles, on peut activer le bloc `noindex` prévu en bas de `netlify.toml`.
