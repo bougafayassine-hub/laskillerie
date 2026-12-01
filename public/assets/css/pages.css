@@ -18,7 +18,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
 .brand:hover{color:var(--ink)}
-.mono{flex:none;width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;padding-right:2px;background:#1800AC;color:#FFFFFF;font-family:Newsreader,Georgia,serif;font-style:italic;font-weight:600;font-size:24px;line-height:1}
+.brand .mono{display:block;flex:none;height:38px;width:auto}
 .brand .logo{display:block;height:24px;width:auto}
 .word{font-family:Archivo,Inter,sans-serif;font-weight:800;font-size:17px;letter-spacing:-.02em;line-height:1.1}
 .secure{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:500;color:var(--muted)}

@@ -26,9 +26,9 @@ docs/registre-des-preuves.md  chiffres et affirmations du site, avec leurs preuv
   assets/css/pages.css  styles communs à inscription.html et merci.html
   404.html            page affichée pour une adresse inexistante
   robots.txt
-  favicon.svg, favicon-32.png, apple-touch-icon.png   (monogramme « S » provisoire, à remplacer par celui du kit logo)
+  favicon.svg, favicon-32.png, apple-touch-icon.png   (monogramme « LS »)
   assets/img/         photo et logos (WebP)
-  assets/img/logo/    logo La Skillerie en SVG (bleu sur fond clair, blanc sur fond foncé) ; le carré « S » à sa gauche est provisoire (.mk-mono, .mono)
+  assets/img/logo/    logo et monogramme « LS » en SVG (bleu sur fond clair, blanc sur fond foncé)
 netlify.toml          dossier publié, en-têtes de sécurité et de cache
 ```
 

@@ -154,7 +154,7 @@ html{scroll-behavior:smooth}
 .mk-float{animation:mkfloat 4.5s ease-in-out infinite}
 .mk-pulse{animation:mkpulse 2s ease-out infinite}
 @media (prefers-reduced-motion: reduce){.mk-float,.mk-pulse{animation:none}.mk-float{transform:rotate(var(--r,0deg))}}
-@media (max-width: 1100px){.mk-fcs{position:static;display:flex;justify-content:flex-end;margin-top:-18px;margin-right:8px}.mk-fc{position:relative !important;top:auto !important;right:auto !important;bottom:auto !important}}
+@media (max-width: 1100px){.mk-fcs{position:static;display:flex;justify-content:flex-end;margin-top:-8px;margin-right:8px}.mk-fc{position:relative !important;top:auto !important;right:auto !important;bottom:auto !important}}
 /* À la fin de la formation, vous maîtriserez ces 6 skills : 6 tuiles */
 .mk-skills{list-style:none;margin:0;padding:8px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;background:var(--tint);border-radius:20px}
 .mk-skill{display:flex;align-items:center;gap:14px;min-width:0;padding:14px 16px;border-radius:16px;background:color-mix(in srgb,var(--chip) 72%,var(--tint))}
@@ -212,7 +212,6 @@ html{scroll-behavior:smooth}
 .mk-navcta::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-110%);animation:mk-shine 6s ease-in-out 2s infinite;pointer-events:none}
 @keyframes mk-shine{0%,78%{transform:translateX(-110%)}100%{transform:translateX(110%)}}
 @media (prefers-reduced-motion: reduce){.mk-navcta::after{animation:none;display:none}}
-.mk-mono{flex:none;display:flex;align-items:center;justify-content:center;background:#1800AC;color:#FFFFFF;font-family:Newsreader,Georgia,serif;font-style:italic;font-weight:600;line-height:1;padding-right:2px;box-sizing:border-box}
 .mk-word{font-family:Archivo,Inter,sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.1}
 .mk-fc-ic{flex:none;width:34px;height:34px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:color-mix(in srgb,var(--accent) 16%,var(--surface));color:color-mix(in srgb,var(--accent) 62%,#000)}
 .mk-fc-t{margin:0;display:flex;flex-direction:column;min-width:0;line-height:1.3}
@@ -233,13 +232,16 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var
 .mk-track:hover{animation-play-state:paused}
 @keyframes mkrise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 .mk-rise{animation:mkrise .7s cubic-bezier(.2,.7,.2,1) both}
-.mk-mbar{display:none !important}
+/* Hero : sur téléphone et tablette, la vidéo passe sous le badge Trustpilot, avant « Méthode terrain » et les boutons */
+.mk-hero{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"a" "v" "b"}
+.mk-hero-a{grid-area:a;min-width:0}
+.mk-hero-b{grid-area:b;min-width:0}
+.mk-hero-v{grid-area:v;min-width:0;margin-top:22px}
+@media (min-width: 1024px){.mk-hero{grid-template-columns:minmax(0,1.24fr) minmax(0,1fr);grid-template-rows:auto auto 1fr;grid-template-areas:"a v" "b v" ". v";column-gap:40px}.mk-hero-v{margin-top:0;align-self:start}}
 @media (min-width: 900px){.mk-sticky{position:sticky;top:96px}}
 @media (max-width: 820px){
 .mk-nav{display:none}
-.mk-mbar{display:flex !important}
 .mk-ctas a{flex:1 1 100%;justify-content:center}
-.mk-footer{padding-bottom:112px !important}
 }
 @media (max-width: 720px){
 .mk-path{grid-template-columns:1fr !important}
@@ -301,7 +303,7 @@ Offre de lancement : <strong style="font-weight: 700;">-10 % pour les 10 premiè
 <header class="mk-h mk-navbar" style="position: sticky; top: 0; z-index: 30; background: var(--h-nav); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--d-line);">
 <div style="max-width: 1200px; margin: 0 auto; padding: 6px var(--gx); box-sizing: border-box; display: flex; align-items: center; gap: 20px;">
 <a href="#top" aria-label="La Skillerie, retour en haut de page" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--d-ink); flex: none;">
-<span class="mk-mono" aria-hidden="true" style="width: 34px; height: 34px; border-radius: 9px; font-size: 24px;">S</span>
+<img src="assets/img/logo/la-skillerie-monogramme-bleu.svg" width="1524" height="1530" alt="" style="display: block; flex: none; height: 40px; width: auto;">
 <span style="display: flex; flex-direction: column; line-height: 1.15;">
 <img class="mk-logo" src="assets/img/logo/la-skillerie-bleu.svg" width="1369" height="266" alt="La Skillerie" style="display: block; height: 24px; width: auto;">
 <span style="display: inline-flex; align-items: center; gap: 5px; margin-top: 5px; font-size: 11px; color: var(--d-soft);">par <img class="mk-logo-i" src="assets/img/yn-growth-logo.webp" width="520" height="87" alt="Y&amp;N Growth" style="height: 13px; width: auto;"><img class="mk-logo-w" src="assets/img/yn-growth-logo-blanc.webp" width="520" height="87" loading="lazy" alt="Y&amp;N Growth" style="height: 13px; width: auto;"></span>
@@ -325,9 +327,9 @@ Offre de lancement : <strong style="font-weight: 700;">-10 % pour les 10 premiè
 <section class="mk-h" style="position: relative; isolation: isolate; background: var(--d-bg); background-image: var(--h-glow); color: var(--d-ink); padding: clamp(16px, 2.2vw, 28px) 0 0; overflow: hidden;">
 <svg aria-hidden="true" width="100%" height="100%" style="position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: var(--h-pattern); mask-image: radial-gradient(ellipse 62% 60% at 90% 10%, #000 0%, transparent 72%);"><defs><pattern id="mk-zellige" width="72" height="72" patternUnits="userSpaceOnUse"><g fill="none" stroke-width="1.2" style="stroke: var(--d-accent);"><rect x="22" y="22" width="28" height="28"></rect><rect x="22" y="22" width="28" height="28" transform="rotate(45 36 36)"></rect><path d="M36 0V16.2M36 55.8V72M0 36H16.2M55.8 36H72M0 0L22 22M72 0L50 22M0 72L22 50M72 72L50 50"></path></g></pattern></defs><rect width="100%" height="100%" fill="url(#mk-zellige)"></rect></svg>
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 var(--gx); box-sizing: border-box;">
-<div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start;">
+<div class="mk-hero">
 
-<div class="mk-rise" style="flex: 1 1 520px; min-width: 0;">
+<div class="mk-rise mk-hero-a">
 <p class="mk-eyebrow" style="display: inline-flex; align-items: center; gap: 8px; margin: 0 0 14px; padding: 5px 12px; border: 1px solid color-mix(in srgb, var(--d-accent) 30%, transparent); border-radius: 999px; background: color-mix(in srgb, var(--d-accent) 7%, transparent); font-size: 13px; font-weight: 600; line-height: 1.4; color: var(--d-accent);"><span aria-hidden="true" style="flex: none; width: 6px; height: 6px; border-radius: 50%; background: currentColor;"></span>Formation Meta Ads en vidéo · Maroc &amp; international</p>
 <h1 style="margin: 0 0 14px; font-family: Archivo, Inter, sans-serif; font-weight: 800; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.1; letter-spacing: -0.02em; color: var(--d-ink); text-wrap: balance;">Apprenez à lancer des pubs Facebook et Instagram <span style="color: var(--d-accent); font-family: Newsreader, Georgia, serif; font-style: italic; font-weight: 500; font-size: 1.08em; letter-spacing: -0.01em;">qui vendent.</span></h1>
 <p style="margin: 0; font-size: clamp(16px, 1.3vw, 18px); line-height: 1.55; color: var(--d-text); max-width: 560px;">Vous ne savez pas par où commencer ? <strong style="font-weight: 600; color: var(--d-ink);">On vous guide étape par étape</strong>, de la création du compte à vos premières campagnes. <strong style="font-weight: 600; color: var(--d-ink);">Et c'est la formation qui suit votre rythme</strong> : aucune présence obligatoire, <strong style="font-weight: 600; color: var(--d-ink);">vous regardez les vidéos quand vous voulez</strong>.</p>
@@ -335,6 +337,9 @@ Offre de lancement : <strong style="font-weight: 700;">-10 % pour les 10 premiè
 <div style="margin-top: 16px;">
 <a href="#trustpilot" aria-label="Note de 4,9 sur 5 sur Trustpilot, voir les avis sur Trustpilot" style="display: inline-flex; align-items: center; gap: 10px; padding: 6px 14px 6px 12px; border: 1px solid var(--d-line2); border-radius: 999px; background: var(--d-card); font-size: 13px; color: var(--d-text); text-decoration: none; min-height: 36px; box-sizing: border-box;"><!-- Logo Trustpilot : étoile officielle (Simple Icons). Pour la version officielle complète, remplacer ce span par le fichier du kit de marque Trustpilot. --><span class="mk-tp" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24"><path fill="#00B67A" d="M17.227 16.67l2.19 6.742-7.413-5.388 5.223-1.354zM24 9.31h-9.165L12.005.589l-2.84 8.723L0 9.3l7.422 5.397-2.84 8.714 7.422-5.388 4.583-3.326L24 9.311z"></path></svg>Trustpilot</span><span style="color: var(--d-accent); letter-spacing: 1px; font-size: 14px;" aria-hidden="true">★★★★★</span><span><strong style="color: var(--d-ink); font-weight: 600;">4,9/5</strong></span></a>
 </div>
+</div>
+
+<div class="mk-rise mk-hero-b" style="animation-delay: .1s;">
 <div style="position: relative; margin: 18px 0 22px; padding: 14px 0; border-top: 1px solid var(--d-line2); border-bottom: 1px solid var(--d-line2); display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center;">
 <span aria-hidden="true" style="position: absolute; top: -1px; left: 20%; width: 60%; height: 2px; background: linear-gradient(90deg, transparent, var(--accent), transparent);"></span>
 <span style="flex: none; display: inline-flex; align-items: center; gap: 7px; padding-right: 16px; border-right: 1px solid var(--d-line2); font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--d-accent);"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17.1l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"></path></svg>Méthode terrain</span>
@@ -348,7 +353,7 @@ Offre de lancement : <strong style="font-weight: 700;">-10 % pour les 10 premiè
 
 </div>
 
-<div class="mk-rise" style="flex: 1 1 420px; min-width: 0; animation-delay: .18s;">
+<div class="mk-rise mk-hero-v" style="animation-delay: .18s;">
 <div class="mk-vwrap" style="position: relative;">
 <div style="border-radius: 24px; background: var(--d-card); border: 1px solid var(--d-line2); box-shadow: var(--h-shadow); overflow: hidden;">
 <div style="display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-bottom: 1px solid var(--d-line2);">
@@ -1081,7 +1086,7 @@ Offre de lancement : <strong style="font-weight: 700;">-10 % pour les 10 premiè
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 var(--gx); box-sizing: border-box;">
 <div style="display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between;">
 <div style="flex: 1 1 280px; min-width: 0; max-width: 360px;">
-<div style="display: flex; align-items: center; gap: 10px; margin-bottom: 16px;"><span class="mk-mono" aria-hidden="true" style="width: 38px; height: 38px; border-radius: 10px; font-size: 26px;">S</span><img src="assets/img/logo/la-skillerie-blanc.svg" width="1369" height="266" loading="lazy" decoding="async" alt="La Skillerie" style="display: block; height: 28px; width: auto;"></div>
+<div style="display: flex; align-items: center; gap: 10px; margin-bottom: 16px;"><img src="assets/img/logo/la-skillerie-monogramme-blanc.svg" width="1524" height="1530" loading="lazy" decoding="async" alt="" style="display: block; flex: none; height: 44px; width: auto;"><img src="assets/img/logo/la-skillerie-blanc.svg" width="1369" height="266" loading="lazy" decoding="async" alt="La Skillerie" style="display: block; height: 28px; width: auto;"></div>
 <p style="margin: 0 0 8px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px;">Une formation conçue par <img src="assets/img/yn-growth-logo-blanc.webp" width="520" height="87" loading="lazy" decoding="async" alt="Y&amp;N Growth" style="height: 20px; width: auto;"></p>
 <p style="margin: 0 0 12px;">Agence spécialisée en Meta Ads, SEO, GEO et création de sites.</p>
 <a href="https://yngrowth.com" style="color: var(--d-text); font-weight: 600;">yngrowth.com</a>
@@ -1129,11 +1134,6 @@ Offre de lancement : <strong style="font-weight: 700;">-10 % pour les 10 premiè
 </div>
 </div>
 
-<!-- BARRE D'ACHAT MOBILE -->
-<div class="mk-mbar" style="position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 40; display: flex; align-items: center; justify-content: space-between; gap: 12px; background: var(--d-bg); border: 1px solid var(--d-line2); border-radius: 18px; padding: 10px 10px 10px 16px; box-shadow: 0 16px 40px rgba(0,0,0,.35);">
-<div style="line-height: 1.25;"><div style="font-family: Archivo, Inter, sans-serif; font-size: 17px; font-weight: 600; color: var(--d-ink);">900 <span style="font-size: .7em;">DH</span></div><div style="font-size: 12px; color: var(--d-soft);">Paiement unique</div></div>
-<a href="inscription.html" style="display: inline-flex; align-items: center; background: var(--accent); color: var(--on-accent); font-weight: 600; font-size: 15px; padding: 13px 20px; border-radius: 12px; text-decoration: none; min-height: 46px; box-sizing: border-box;">Démarrer</a>
-</div>
 
 </div>
 <script>
