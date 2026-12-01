@@ -10,11 +10,13 @@ Ce fichier n'est pas publié (il est hors du dossier `public/`).
 | 2 | plus de 100 clients accompagnés en 9 mois (Y&N Growth) | Accueil (hero, « Ce qui fait la différence », formateur), page auteur | Liste des clients ou factures sur la période, avec les dates de début et de fin des 9 mois | | À documenter |
 | 3 | plus de 280 campagnes gérées | Badge du hero, carte agence, page auteur | Export des campagnes des comptes gérés | | À documenter |
 | 4 | plus de 30 sites créés | Carte agence, page auteur | Liste des sites livrés | | À documenter |
-| 5 | deux boutiques en ligne, 20 000 € de chiffre d'affaires mensuel entre 2017 et 2019 | Formateur, page auteur | Relevés Shopify ou bancaires | | À documenter |
+| 5 | deux boutiques en ligne, 40 000 € de chiffre d'affaires mensuel entre 2017 et 2019 | Formateur, page auteur | Relevés Shopify ou bancaires | | À documenter |
 | 6 | 4,9/5 sur Trustpilot | Badge du hero | Profil Trustpilot réel, note et nombre d'avis | | **Ne pas publier** tant que la note n'est pas réelle |
 | 7 | 22,8 M de personnes atteignables avec une pub Facebook au Maroc ; 15,1 M sur Instagram ; 92 % d'internautes (35,5 M) | « Pourquoi Meta Ads » | DataReportal, « Digital 2026: Morocco » (lien à ajouter dans le registre) | | Vérifier les chiffres et la date du rapport |
 | 8 | La seule formation Meta Ads au Maroc qui vous conseille aussi sur votre site | « Ce qui fait la différence » | Veille des formations concurrentes au Maroc | | Affirmation difficile à prouver : à vérifier ou à adoucir |
 | 9 | Créée par une agence Meta Ads | Badge du hero | — | | Formulation retenue (sans logo Meta, sans « agence Meta ») |
+| 10 | Étude de cas Dentist Companion : plus de 130 $ dépensés pour aucun lead qualifié avant reprise (d'après la cliente) ; après reprise, 43 prospects pour environ 163 $ ; session complète 9/9 ; 2 leads conclus en retargeting | Page auteur | Captures du gestionnaire de publicités (avant / après), capture du formulaire, **accord écrit de la cliente** pour publier son nom, ses chiffres et ses captures | 2026-12-01 | Accord écrit à conserver |
+| 11 | Certifications Meta et Google Ads obtenues en 2019 ; Master SKEMA (Sophia Antipolis) et Master in Management à Raleigh, juillet 2022 | Page auteur, données structurées (alumniOf) | Certificats, diplômes | | Vérifier l'intitulé officiel de l'université de Raleigh |
 
 ## Faits d'identité (à garder identiques partout : site, données structurées, LinkedIn, Instagram)
 

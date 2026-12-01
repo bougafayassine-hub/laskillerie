@@ -48,6 +48,7 @@ netlify.toml          dossier publié, en-têtes de sécurité et de cache
 À régler en haut du script de `inscription.html` :
 
 - `PAYMENT_URL` : le lien de paiement. Tant qu'il est vide, le bouton mène à `merci.html?apercu=1` (bandeau rose « Aperçu »).
+- Paiement prévu par carte bancaire via le **CMI** (Centre Monétique Interbancaire). Le formulaire de paiement CMI doit être signé avec une clé secrète (« store key ») : ce calcul ne peut pas se faire dans la page, il faut une fonction côté serveur (par exemple une Netlify Function) ou le lien de paiement fourni par la banque.
 - `CODES` : codes promo affichés (`META10` = -10 %). La réduction doit aussi être créée chez le prestataire de paiement, sinon le client paiera le plein tarif.
 - Un code peut être prérempli par l'adresse : `inscription.html?code=META10`.
 
@@ -71,7 +72,7 @@ githack garde la page en cache quelques minutes : si une modification n'apparaî
 
 Avant la mise en ligne :
 
-- compléter les cases roses (prestataires de paiement / vidéo / emailing, numéro de déclaration CNDP, représentant UE éventuel, médiateur éventuel). Vendeur déjà renseigné : Yassine Bougafa (Y&N Growth), auto-entrepreneur, ICE, IF et taxe professionnelle, TVA non applicable, email contact@laskillerie.com, adresse 11, rue Hôpital Espagnol, 90000 Tanger ;
+- compléter les cases roses (prestataires vidéo / emailing, numéro de déclaration CNDP, représentant UE éventuel, médiateur éventuel). Vendeur déjà renseigné : Yassine Bougafa (Y&N Growth), auto-entrepreneur, ICE, IF et taxe professionnelle, TVA non applicable, email contact@laskillerie.com, adresse 11, rue Hôpital Espagnol, 90000 Tanger ;
 - faire relire les deux documents par un juriste ;
 - déclarer les traitements auprès de la CNDP ;
 - l'email de confirmation de commande doit rappeler la demande d'accès immédiat et la perte du droit de rétractation (case cochée à l'inscription, article 9 des CGV) ;
@@ -121,8 +122,8 @@ Noms des robots d'IA dans `robots.txt`, chiffres du registre des preuves, dates 
 
 ## À compléter avant le lancement
 
-- **Les cases roses** : témoignages, note Trustpilot, durées et nombre de vidéos, `[mois année]`, `[moyen de paiement]`, `[15 minutes]`, `[WhatsApp]`, etc.
-- **Les liens provisoires** (`href="#…"`) : `#calendly`, `#whatsapp` (aussi sur `merci.html`), `#trustpilot` (badge et « Tous les avis » du hero), `#video`, `#espace-eleve` (aussi sur `merci.html`), `#attestation`, `#journal`.
+- **Les cases roses** : témoignages, note Trustpilot, durées et nombre de vidéos, `[mois année]`, `[WhatsApp]`, etc.
+- **Les liens provisoires** (`href="#…"`) : `#whatsapp` (aussi sur `merci.html`), `#trustpilot` (badge et « Tous les avis » du hero), `#video`, `#espace-eleve` (aussi sur `merci.html`), `#attestation`, `#journal`.
 - **Le domaine** : dans `index.html`, décommenter les balises `canonical` et `og:url` et y mettre l'adresse définitive.
 - **Indexation** : tant que des cases roses sont visibles, on peut activer le bloc `noindex` prévu en bas de `netlify.toml`.
 
