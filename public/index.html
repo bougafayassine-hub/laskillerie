@@ -207,7 +207,12 @@ html{scroll-behavior:smooth}
 }
 @media (prefers-reduced-motion: reduce){.mk-cardots span,.mk-carbtn{transition:none}}
 /* Marque (pas encore de logo) et badge du hero */
-.mk-mono{flex:none;display:flex;align-items:center;justify-content:center;background:var(--accent);color:var(--on-accent);font-family:Archivo,Inter,sans-serif;font-weight:800;line-height:1;letter-spacing:-.02em}
+/* Bouton « Démarrer » de la barre de navigation : reflet lumineux discret toutes les 6 s */
+.mk-navcta{position:relative;overflow:hidden;isolation:isolate}
+.mk-navcta::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-110%);animation:mk-shine 6s ease-in-out 2s infinite;pointer-events:none}
+@keyframes mk-shine{0%,78%{transform:translateX(-110%)}100%{transform:translateX(110%)}}
+@media (prefers-reduced-motion: reduce){.mk-navcta::after{animation:none;display:none}}
+.mk-mono{flex:none;display:flex;align-items:center;justify-content:center;background:#1800AC;color:#FFFFFF;font-family:Newsreader,Georgia,serif;font-style:italic;font-weight:600;line-height:1;padding-right:2px;box-sizing:border-box}
 .mk-word{font-family:Archivo,Inter,sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.1}
 .mk-fc-ic{flex:none;width:34px;height:34px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:color-mix(in srgb,var(--accent) 16%,var(--surface));color:color-mix(in srgb,var(--accent) 62%,#000)}
 .mk-fc-t{margin:0;display:flex;flex-direction:column;min-width:0;line-height:1.3}
@@ -296,10 +301,10 @@ Offre de lancement : <strong style="font-weight: 700;">-10 % pour les 10 premiè
 <header class="mk-h mk-navbar" style="position: sticky; top: 0; z-index: 30; background: var(--h-nav); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--d-line);">
 <div style="max-width: 1200px; margin: 0 auto; padding: 6px var(--gx); box-sizing: border-box; display: flex; align-items: center; gap: 20px;">
 <a href="#top" aria-label="La Skillerie, retour en haut de page" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--d-ink); flex: none;">
-<span class="mk-mono" aria-hidden="true" style="width: 32px; height: 32px; border-radius: 9px; font-size: 19px;">S</span>
+<span class="mk-mono" aria-hidden="true" style="width: 34px; height: 34px; border-radius: 9px; font-size: 24px;">S</span>
 <span style="display: flex; flex-direction: column; line-height: 1.15;">
-<span class="mk-word" style="font-size: 17px; color: var(--d-ink);">La Skillerie</span>
-<span style="display: inline-flex; align-items: center; gap: 5px; margin-top: 2px; font-size: 11px; color: var(--d-soft);">par <img class="mk-logo-i" src="assets/img/yn-growth-logo.webp" width="520" height="87" alt="Y&amp;N Growth" style="height: 13px; width: auto;"><img class="mk-logo-w" src="assets/img/yn-growth-logo-blanc.webp" width="520" height="87" loading="lazy" alt="Y&amp;N Growth" style="height: 13px; width: auto;"></span>
+<img class="mk-logo" src="assets/img/logo/la-skillerie-bleu.svg" width="1369" height="266" alt="La Skillerie" style="display: block; height: 24px; width: auto;">
+<span style="display: inline-flex; align-items: center; gap: 5px; margin-top: 5px; font-size: 11px; color: var(--d-soft);">par <img class="mk-logo-i" src="assets/img/yn-growth-logo.webp" width="520" height="87" alt="Y&amp;N Growth" style="height: 13px; width: auto;"><img class="mk-logo-w" src="assets/img/yn-growth-logo-blanc.webp" width="520" height="87" loading="lazy" alt="Y&amp;N Growth" style="height: 13px; width: auto;"></span>
 </span>
 </a>
 <nav class="mk-nav" aria-label="Sections de la page" style="flex: 1 1 auto; min-width: 0; overflow-x: auto;">
@@ -310,7 +315,7 @@ Offre de lancement : <strong style="font-weight: 700;">-10 % pour les 10 premiè
 <a href="blog.html" style="color: var(--d-text); text-decoration: none; font-size: 14px; font-weight: 500; padding: 8px 12px; border-radius: 999px; white-space: nowrap;">Blog</a>
 </div>
 </nav>
-<a href="inscription.html" class="mk-btn" style="flex: none; margin-left: auto; background: var(--accent); color: var(--on-accent); text-decoration: none; font-weight: 600; font-size: 14px; padding: 9px 16px; border-radius: 10px; white-space: nowrap;">Démarrer</a>
+<a href="inscription.html" class="mk-btn mk-navcta" style="flex: none; margin-left: auto; background: var(--accent); color: var(--on-accent); text-decoration: none; font-weight: 600; font-size: 14px; padding: 9px 16px; border-radius: 10px; white-space: nowrap;">Démarrer</a>
 </div>
 </header>
 
@@ -532,9 +537,9 @@ Offre de lancement : <strong style="font-weight: 700;">-10 % pour les 10 premiè
 </div>
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 24px 28px; margin-top: 40px;">
-<div style="border-top: 1px solid var(--d-line2); padding-top: 18px;"><svg style="color: var(--d-accent);" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"></path></svg><h3 style="margin: 12px 0 4px; font-size: 16px; font-weight: 600; color: var(--d-ink);">Valable partout, avec un bonus Maroc</h3><p style="margin: 0; font-size: 14px; color: var(--d-soft);">La méthode marche quel que soit le pays que vous ciblez. En plus, des conseils précis pour le marché marocain.</p></div>
-<div style="border-top: 1px solid var(--d-line2); padding-top: 18px;"><svg style="color: var(--d-accent);" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"></rect><path d="M10 8.5l4.5 2.5-4.5 2.5z"></path><path d="M8 21h8"></path></svg><h3 style="margin: 12px 0 4px; font-size: 16px; font-weight: 600; color: var(--d-ink);">En vidéo, à votre rythme</h3><p style="margin: 0; font-size: 14px; color: var(--d-soft);">Vous commencez le jour de l'achat et revoyez une vidéo autant de fois que nécessaire.</p></div>
-<div style="border-top: 1px solid var(--d-line2); padding-top: 18px;"><svg style="color: var(--d-accent);" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect></svg><h3 style="margin: 12px 0 4px; font-size: 16px; font-weight: 600; color: var(--d-ink);">Tout au même endroit</h3><p style="margin: 0; font-size: 14px; color: var(--d-soft);">Plutôt que des centaines de vidéos YouTube à trier, un parcours dans l'ordre, vérifié et mis à jour.</p></div>
+<div style="border-top: 1px solid var(--d-line2); padding-top: 18px; display: flex; gap: 12px; align-items: flex-start;"><svg style="flex: none; color: var(--d-accent);" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"></path></svg><div style="min-width: 0;"><h3 style="margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--d-ink);">Valable partout, avec un bonus Maroc</h3><p style="margin: 0; font-size: 14px; color: var(--d-soft);">La méthode marche quel que soit le pays que vous ciblez. En plus, des conseils précis pour le marché marocain.</p></div></div>
+<div style="border-top: 1px solid var(--d-line2); padding-top: 18px; display: flex; gap: 12px; align-items: flex-start;"><svg style="flex: none; color: var(--d-accent);" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"></rect><path d="M10 8.5l4.5 2.5-4.5 2.5z"></path><path d="M8 21h8"></path></svg><div style="min-width: 0;"><h3 style="margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--d-ink);">En vidéo, à votre rythme</h3><p style="margin: 0; font-size: 14px; color: var(--d-soft);">Vous commencez le jour de l'achat et revoyez une vidéo autant de fois que nécessaire.</p></div></div>
+<div style="border-top: 1px solid var(--d-line2); padding-top: 18px; display: flex; gap: 12px; align-items: flex-start;"><svg style="flex: none; color: var(--d-accent);" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect></svg><div style="min-width: 0;"><h3 style="margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--d-ink);">Tout au même endroit</h3><p style="margin: 0; font-size: 14px; color: var(--d-soft);">Plutôt que des centaines de vidéos YouTube à trier, un parcours dans l'ordre, vérifié et mis à jour.</p></div></div>
 </div>
 </div>
 </section>
@@ -1072,18 +1077,18 @@ Offre de lancement : <strong style="font-weight: 700;">-10 % pour les 10 premiè
 </main>
 
 <!-- FOOTER -->
-<footer id="journal" class="mk-footer" style="background: var(--d-bg); color: var(--d-soft); padding: 56px 0 32px; font-size: 14px;">
+<footer class="mk-footer" style="background: var(--d-bg); color: var(--d-soft); padding: 56px 0 32px; font-size: 14px;">
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 var(--gx); box-sizing: border-box;">
 <div style="display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between;">
 <div style="flex: 1 1 280px; min-width: 0; max-width: 360px;">
-<div style="display: flex; align-items: center; gap: 10px; margin-bottom: 16px;"><span class="mk-mono" aria-hidden="true" style="width: 36px; height: 36px; border-radius: 10px; font-size: 21px;">S</span><span class="mk-word" style="font-size: 18px; color: var(--d-ink);">La Skillerie</span></div>
+<div style="display: flex; align-items: center; gap: 10px; margin-bottom: 16px;"><span class="mk-mono" aria-hidden="true" style="width: 38px; height: 38px; border-radius: 10px; font-size: 26px;">S</span><img src="assets/img/logo/la-skillerie-blanc.svg" width="1369" height="266" loading="lazy" decoding="async" alt="La Skillerie" style="display: block; height: 28px; width: auto;"></div>
 <p style="margin: 0 0 8px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px;">Une formation conçue par <img src="assets/img/yn-growth-logo-blanc.webp" width="520" height="87" loading="lazy" decoding="async" alt="Y&amp;N Growth" style="height: 20px; width: auto;"></p>
 <p style="margin: 0 0 12px;">Agence spécialisée en Meta Ads, SEO, GEO et création de sites.</p>
 <a href="https://yngrowth.com" style="color: var(--d-text); font-weight: 600;">yngrowth.com</a>
 </div>
 <div style="flex: 2 1 520px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(140px, 100%), 1fr)); gap: 28px;">
 <div><div style="font-weight: 600; color: var(--d-ink); margin-bottom: 12px;">La formation</div><div style="display: flex; flex-direction: column; gap: 8px;"><a href="#pour-qui" style="color: var(--d-soft); text-decoration: none;">Pour qui</a><a href="#programme" style="color: var(--d-soft); text-decoration: none;">Programme</a><a href="#bonus" style="color: var(--d-soft); text-decoration: none;">Bonus</a><a href="#faq" style="color: var(--d-soft); text-decoration: none;">FAQ</a><a href="yassine-bougafa.html" style="color: var(--d-soft); text-decoration: none;">Le formateur</a></div></div>
-<div><div style="font-weight: 600; color: var(--d-ink); margin-bottom: 12px;">Ressources</div><div style="display: flex; flex-direction: column; gap: 8px;"><a href="blog.html" style="color: var(--d-soft); text-decoration: none;">Blog</a><a href="#journal" style="color: var(--d-soft); text-decoration: none;">Journal des mises à jour</a><a href="#attestation" style="color: var(--d-soft); text-decoration: none;">Vérifier une attestation</a><a href="#espace-eleve" style="color: var(--d-soft); text-decoration: none;">Espace élève</a></div></div>
+<div><div style="font-weight: 600; color: var(--d-ink); margin-bottom: 12px;">Ressources</div><div style="display: flex; flex-direction: column; gap: 8px;"><a href="blog.html" style="color: var(--d-soft); text-decoration: none;">Blog</a><a href="#attestation" style="color: var(--d-soft); text-decoration: none;">Vérifier une attestation</a><a href="#espace-eleve" style="color: var(--d-soft); text-decoration: none;">Espace élève</a></div></div>
 <div><div style="font-weight: 600; color: var(--d-ink); margin-bottom: 12px;">Contact</div><div style="display: flex; flex-direction: column; gap: 8px;"><a href="https://calendly.com/bougafa-yassine/30min" target="_blank" rel="noopener" style="color: var(--d-soft); text-decoration: none;">Réserver un appel</a><a href="mailto:contact@laskillerie.com" style="color: var(--d-soft); text-decoration: none;">contact@laskillerie.com</a><span>[WhatsApp]</span><span>Tanger, Maroc</span></div></div>
 <div><div style="font-weight: 600; color: var(--d-ink); margin-bottom: 12px;">Légal</div><div style="display: flex; flex-direction: column; gap: 8px;"><a href="mentions-legales.html" style="color: var(--d-soft); text-decoration: none;">Mentions légales</a><a href="cgv.html" style="color: var(--d-soft); text-decoration: none;">CGV</a><a href="confidentialite.html" style="color: var(--d-soft); text-decoration: none;">Confidentialité</a></div></div>
 </div>
