@@ -226,7 +226,7 @@ a{transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease
 .mk-nav a:hover{background:var(--d-card)}
 a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;box-shadow:0 0 0 2px var(--d-bg)}
 @keyframes mkscroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-.mk-track{animation:mkscroll 110s linear infinite}
+.mk-track{animation:mkscroll 95s linear infinite}
 .mk-track:hover{animation-play-state:paused}
 @keyframes mkrise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 .mk-rise{animation:mkrise .7s cubic-bezier(.2,.7,.2,1) both}
@@ -312,14 +312,22 @@ body{background:#FBF8F3}
 @media (prefers-reduced-motion: reduce){.mk-bio,.mk-bio-arrow{transition:none}}
 @media (max-width: 420px){.mk-eyebrow{font-size:12px !important;padding:4px 10px !important;gap:6px !important;letter-spacing:-.005em}}
 /* Avis qui défilent sous le hero : cartes compactes */
-.mk-tq{margin:0 12px 0 0;width:min(320px,80vw);flex:none;box-sizing:border-box;display:flex;flex-direction:column;gap:8px;padding:12px 14px;border-radius:12px;background:var(--d-card);border:1px solid var(--d-line2)}
+.mk-tq{margin:0 12px 0 0;width:min(260px,74vw);flex:none;box-sizing:border-box;display:flex;flex-direction:column;gap:8px;padding:12px 14px;border-radius:12px;background:var(--d-card);border:1px solid var(--d-line2)}
 .mk-tq figcaption{display:flex;align-items:center;gap:8px;min-width:0}
 .mk-tq-av{flex:none;width:28px;height:28px;border-radius:50%;background:var(--d-line2);color:var(--d-ink);display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;letter-spacing:.02em}
 .mk-tq-who{display:flex;flex-direction:column;min-width:0;line-height:1.25}
 .mk-tq-who b{font-size:13px;font-weight:600;color:var(--d-ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .mk-tq-who span{font-size:11px;color:var(--d-soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .mk-tq-beta{margin-left:auto;flex:none;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--d-accent) 12%,transparent);color:var(--d-accent);font-size:10.5px;font-weight:700;letter-spacing:.02em;white-space:nowrap}
-.mk-tq blockquote{margin:0;font-size:13px;line-height:1.5;color:var(--d-text)}
+.mk-tq blockquote{margin:0;font-size:13px;line-height:1.45;color:var(--d-text);text-wrap:wrap;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.mk-tq.is-open blockquote{display:block;-webkit-line-clamp:unset;overflow:visible}
+.mk-track{align-items:flex-start}
+.mk-tq-more{align-self:flex-start;display:inline-flex;align-items:center;gap:5px;min-height:32px;margin:0;padding:5px 12px;border-radius:999px;border:1px solid var(--d-line2);background:var(--d-bg2);color:var(--d-ink);font:600 12.5px/1.2 Inter,system-ui,sans-serif;cursor:pointer;transition:border-color .2s ease,background-color .2s ease}
+.mk-tq-more:hover{border-color:var(--d-accent)}
+.mk-tq-more[hidden]{display:none}
+.mk-tq-more svg{transition:transform .2s ease}
+.mk-tq.is-open .mk-tq-more svg{transform:rotate(180deg)}
+@media (prefers-reduced-motion: reduce){.mk-tq-more,.mk-tq-more svg{transition:none}}
 .mk-tq blockquote sup{font-size:.7em;line-height:0}
 </style>
 </head>
@@ -425,103 +433,123 @@ Offre de lancement : <strong style="font-weight: 700;">-10 % pour les 10 premiè
 <div class="mk-track" style="display: flex; width: max-content; padding-left: var(--gx);">
 
 <figure class="mk-tq">
-<figcaption><span class="mk-tq-av" aria-hidden="true">AZ</span><span class="mk-tq-who"><b>Aymane Z.</b></span><span class="mk-tq-beta">Version bêta</span></figcaption>
+<figcaption><span class="mk-tq-av" aria-hidden="true">AZ</span><span class="mk-tq-who"><b>Aymane Z.</b></span><span class="mk-tq-beta" title="Participant à la version bêta">Bêta</span></figcaption>
 <blockquote>Je payais une agence 5&#160;500&#160;DH par mois pour gérer mes campagnes. Je suis autonome maintenant.</blockquote>
+<button type="button" class="mk-tq-more" aria-expanded="false" hidden><span>Lire la suite</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
 </figure>
 
 <figure class="mk-tq">
-<figcaption><span class="mk-tq-av" aria-hidden="true">OZ</span><span class="mk-tq-who"><b>Oumaima Z.</b><span>Cabinet d'architecture</span></span><span class="mk-tq-beta">Version bêta</span></figcaption>
+<figcaption><span class="mk-tq-av" aria-hidden="true">OZ</span><span class="mk-tq-who"><b>Oumaima Z.</b><span>Cabinet d'architecture</span></span><span class="mk-tq-beta" title="Participant à la version bêta">Bêta</span></figcaption>
 <blockquote>1<sup>re</sup> campagne lancée 48&#160;h après avoir visionné 75&#160;% de la formation, pour mon cabinet d'architecture. Des résultats acceptables pour le moment !</blockquote>
+<button type="button" class="mk-tq-more" aria-expanded="false" hidden><span>Lire la suite</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
 </figure>
 
 <figure class="mk-tq">
-<figcaption><span class="mk-tq-av" aria-hidden="true">SK</span><span class="mk-tq-who"><b>Simo K.</b><span>Agence de voyage (Omra)</span></span><span class="mk-tq-beta">Version bêta</span></figcaption>
-<blockquote>Yassine m'a proposé le contenu de la formation en exclusivité. J'ai pu le fournir à Ahmed, le chargé de communication de notre agence de voyage spécialisée en Omra : il a pu monter en compétences assez vite et il est autonome pour gérer nos campagnes.</blockquote>
+<figcaption><span class="mk-tq-av" aria-hidden="true">SK</span><span class="mk-tq-who"><b>Simo K.</b><span>Agence de voyage (Omra)</span></span><span class="mk-tq-beta" title="Participant à la version bêta">Bêta</span></figcaption>
+<blockquote>Yassine m'a proposé le contenu de la formation en exclusivité. Ahmed, notre chargé de communication, a suivi la formation : il a pu monter en compétences assez vite et il est autonome pour gérer nos campagnes.</blockquote>
+<button type="button" class="mk-tq-more" aria-expanded="false" hidden><span>Lire la suite</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
 </figure>
 
 <figure class="mk-tq">
-<figcaption><span class="mk-tq-av" aria-hidden="true">JB</span><span class="mk-tq-who"><b>Jihane B.</b></span><span class="mk-tq-beta">Version bêta</span></figcaption>
+<figcaption><span class="mk-tq-av" aria-hidden="true">JB</span><span class="mk-tq-who"><b>Jihane B.</b></span><span class="mk-tq-beta" title="Participant à la version bêta">Bêta</span></figcaption>
 <blockquote>J'avais beaucoup d'a priori sur ce type de formation pré-enregistrée, je pensais que je n'allais pas pouvoir suivre, mais on est accompagné du début à la fin.</blockquote>
+<button type="button" class="mk-tq-more" aria-expanded="false" hidden><span>Lire la suite</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
 </figure>
 
 <figure class="mk-tq">
-<figcaption><span class="mk-tq-av" aria-hidden="true">JZ</span><span class="mk-tq-who"><b>Jamal Z.</b></span><span class="mk-tq-beta">Version bêta</span></figcaption>
+<figcaption><span class="mk-tq-av" aria-hidden="true">JZ</span><span class="mk-tq-who"><b>Jamal Z.</b></span><span class="mk-tq-beta" title="Participant à la version bêta">Bêta</span></figcaption>
 <blockquote>Sympa de pouvoir regarder les vidéos plusieurs fois et de pouvoir mettre pause pour aller sur Meta Business Suite faire mes manipulations. Les explications étaient claires.</blockquote>
+<button type="button" class="mk-tq-more" aria-expanded="false" hidden><span>Lire la suite</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
 </figure>
 
 <figure class="mk-tq">
-<figcaption><span class="mk-tq-av" aria-hidden="true">YA</span><span class="mk-tq-who"><b>Yasser A.</b></span><span class="mk-tq-beta">Version bêta</span></figcaption>
+<figcaption><span class="mk-tq-av" aria-hidden="true">YA</span><span class="mk-tq-who"><b>Yasser A.</b></span><span class="mk-tq-beta" title="Participant à la version bêta">Bêta</span></figcaption>
 <blockquote>J'ai pu avoir accès en exclusivité au contenu de la formation de La Skillerie : très pédagogue, Yassine, et je trouve le contenu très clair.</blockquote>
+<button type="button" class="mk-tq-more" aria-expanded="false" hidden><span>Lire la suite</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
 </figure>
 
 <figure class="mk-tq">
-<figcaption><span class="mk-tq-av" aria-hidden="true">AH</span><span class="mk-tq-who"><b>Asmae H.</b></span><span class="mk-tq-beta">Version bêta</span></figcaption>
+<figcaption><span class="mk-tq-av" aria-hidden="true">AH</span><span class="mk-tq-who"><b>Asmae H.</b></span><span class="mk-tq-beta" title="Participant à la version bêta">Bêta</span></figcaption>
 <blockquote>Bonne formation si l'on veut faire une reconversion professionnelle vers les métiers du media buying, avec de bons outils à disposition pour produire un travail de qualité pour ses futurs clients.</blockquote>
+<button type="button" class="mk-tq-more" aria-expanded="false" hidden><span>Lire la suite</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
 </figure>
 
 <figure class="mk-tq">
-<figcaption><span class="mk-tq-av" aria-hidden="true">HM</span><span class="mk-tq-who"><b>Halima M.</b></span><span class="mk-tq-beta">Version bêta</span></figcaption>
+<figcaption><span class="mk-tq-av" aria-hidden="true">HM</span><span class="mk-tq-who"><b>Halima M.</b></span><span class="mk-tq-beta" title="Participant à la version bêta">Bêta</span></figcaption>
 <blockquote>Le dashboard pour gérer les publicités me faisait peur ; là, il me fait beaucoup moins peur.</blockquote>
+<button type="button" class="mk-tq-more" aria-expanded="false" hidden><span>Lire la suite</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
 </figure>
 
 <figure class="mk-tq">
-<figcaption><span class="mk-tq-av" aria-hidden="true">SA</span><span class="mk-tq-who"><b>Safouane A.</b></span><span class="mk-tq-beta">Version bêta</span></figcaption>
+<figcaption><span class="mk-tq-av" aria-hidden="true">SA</span><span class="mk-tq-who"><b>Safouane A.</b></span><span class="mk-tq-beta" title="Participant à la version bêta">Bêta</span></figcaption>
 <blockquote>Je trouve super arrangeant le fait que j'aie pu gérer mon temps comme je veux.</blockquote>
+<button type="button" class="mk-tq-more" aria-expanded="false" hidden><span>Lire la suite</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
 </figure>
 
 <figure class="mk-tq">
-<figcaption><span class="mk-tq-av" aria-hidden="true">AM</span><span class="mk-tq-who"><b>Anouar M.</b></span><span class="mk-tq-beta">Version bêta</span></figcaption>
+<figcaption><span class="mk-tq-av" aria-hidden="true">AM</span><span class="mk-tq-who"><b>Anouar M.</b></span><span class="mk-tq-beta" title="Participant à la version bêta">Bêta</span></figcaption>
 <blockquote>Je recommande la formation à tous les entrepreneurs qui ne veulent plus perdre leur argent bêtement.</blockquote>
+<button type="button" class="mk-tq-more" aria-expanded="false" hidden><span>Lire la suite</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
 </figure>
 
 <figure class="mk-tq" aria-hidden="true">
-<figcaption><span class="mk-tq-av" aria-hidden="true">AZ</span><span class="mk-tq-who"><b>Aymane Z.</b></span><span class="mk-tq-beta">Version bêta</span></figcaption>
+<figcaption><span class="mk-tq-av" aria-hidden="true">AZ</span><span class="mk-tq-who"><b>Aymane Z.</b></span><span class="mk-tq-beta" title="Participant à la version bêta">Bêta</span></figcaption>
 <blockquote>Je payais une agence 5&#160;500&#160;DH par mois pour gérer mes campagnes. Je suis autonome maintenant.</blockquote>
+<button type="button" class="mk-tq-more" aria-expanded="false" tabindex="-1" hidden><span>Lire la suite</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
 </figure>
 
 <figure class="mk-tq" aria-hidden="true">
-<figcaption><span class="mk-tq-av" aria-hidden="true">OZ</span><span class="mk-tq-who"><b>Oumaima Z.</b><span>Cabinet d'architecture</span></span><span class="mk-tq-beta">Version bêta</span></figcaption>
+<figcaption><span class="mk-tq-av" aria-hidden="true">OZ</span><span class="mk-tq-who"><b>Oumaima Z.</b><span>Cabinet d'architecture</span></span><span class="mk-tq-beta" title="Participant à la version bêta">Bêta</span></figcaption>
 <blockquote>1<sup>re</sup> campagne lancée 48&#160;h après avoir visionné 75&#160;% de la formation, pour mon cabinet d'architecture. Des résultats acceptables pour le moment !</blockquote>
+<button type="button" class="mk-tq-more" aria-expanded="false" tabindex="-1" hidden><span>Lire la suite</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
 </figure>
 
 <figure class="mk-tq" aria-hidden="true">
-<figcaption><span class="mk-tq-av" aria-hidden="true">SK</span><span class="mk-tq-who"><b>Simo K.</b><span>Agence de voyage (Omra)</span></span><span class="mk-tq-beta">Version bêta</span></figcaption>
-<blockquote>Yassine m'a proposé le contenu de la formation en exclusivité. J'ai pu le fournir à Ahmed, le chargé de communication de notre agence de voyage spécialisée en Omra : il a pu monter en compétences assez vite et il est autonome pour gérer nos campagnes.</blockquote>
+<figcaption><span class="mk-tq-av" aria-hidden="true">SK</span><span class="mk-tq-who"><b>Simo K.</b><span>Agence de voyage (Omra)</span></span><span class="mk-tq-beta" title="Participant à la version bêta">Bêta</span></figcaption>
+<blockquote>Yassine m'a proposé le contenu de la formation en exclusivité. Ahmed, notre chargé de communication, a suivi la formation : il a pu monter en compétences assez vite et il est autonome pour gérer nos campagnes.</blockquote>
+<button type="button" class="mk-tq-more" aria-expanded="false" tabindex="-1" hidden><span>Lire la suite</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
 </figure>
 
 <figure class="mk-tq" aria-hidden="true">
-<figcaption><span class="mk-tq-av" aria-hidden="true">JB</span><span class="mk-tq-who"><b>Jihane B.</b></span><span class="mk-tq-beta">Version bêta</span></figcaption>
+<figcaption><span class="mk-tq-av" aria-hidden="true">JB</span><span class="mk-tq-who"><b>Jihane B.</b></span><span class="mk-tq-beta" title="Participant à la version bêta">Bêta</span></figcaption>
 <blockquote>J'avais beaucoup d'a priori sur ce type de formation pré-enregistrée, je pensais que je n'allais pas pouvoir suivre, mais on est accompagné du début à la fin.</blockquote>
+<button type="button" class="mk-tq-more" aria-expanded="false" tabindex="-1" hidden><span>Lire la suite</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
 </figure>
 
 <figure class="mk-tq" aria-hidden="true">
-<figcaption><span class="mk-tq-av" aria-hidden="true">JZ</span><span class="mk-tq-who"><b>Jamal Z.</b></span><span class="mk-tq-beta">Version bêta</span></figcaption>
+<figcaption><span class="mk-tq-av" aria-hidden="true">JZ</span><span class="mk-tq-who"><b>Jamal Z.</b></span><span class="mk-tq-beta" title="Participant à la version bêta">Bêta</span></figcaption>
 <blockquote>Sympa de pouvoir regarder les vidéos plusieurs fois et de pouvoir mettre pause pour aller sur Meta Business Suite faire mes manipulations. Les explications étaient claires.</blockquote>
+<button type="button" class="mk-tq-more" aria-expanded="false" tabindex="-1" hidden><span>Lire la suite</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
 </figure>
 
 <figure class="mk-tq" aria-hidden="true">
-<figcaption><span class="mk-tq-av" aria-hidden="true">YA</span><span class="mk-tq-who"><b>Yasser A.</b></span><span class="mk-tq-beta">Version bêta</span></figcaption>
+<figcaption><span class="mk-tq-av" aria-hidden="true">YA</span><span class="mk-tq-who"><b>Yasser A.</b></span><span class="mk-tq-beta" title="Participant à la version bêta">Bêta</span></figcaption>
 <blockquote>J'ai pu avoir accès en exclusivité au contenu de la formation de La Skillerie : très pédagogue, Yassine, et je trouve le contenu très clair.</blockquote>
+<button type="button" class="mk-tq-more" aria-expanded="false" tabindex="-1" hidden><span>Lire la suite</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
 </figure>
 
 <figure class="mk-tq" aria-hidden="true">
-<figcaption><span class="mk-tq-av" aria-hidden="true">AH</span><span class="mk-tq-who"><b>Asmae H.</b></span><span class="mk-tq-beta">Version bêta</span></figcaption>
+<figcaption><span class="mk-tq-av" aria-hidden="true">AH</span><span class="mk-tq-who"><b>Asmae H.</b></span><span class="mk-tq-beta" title="Participant à la version bêta">Bêta</span></figcaption>
 <blockquote>Bonne formation si l'on veut faire une reconversion professionnelle vers les métiers du media buying, avec de bons outils à disposition pour produire un travail de qualité pour ses futurs clients.</blockquote>
+<button type="button" class="mk-tq-more" aria-expanded="false" tabindex="-1" hidden><span>Lire la suite</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
 </figure>
 
 <figure class="mk-tq" aria-hidden="true">
-<figcaption><span class="mk-tq-av" aria-hidden="true">HM</span><span class="mk-tq-who"><b>Halima M.</b></span><span class="mk-tq-beta">Version bêta</span></figcaption>
+<figcaption><span class="mk-tq-av" aria-hidden="true">HM</span><span class="mk-tq-who"><b>Halima M.</b></span><span class="mk-tq-beta" title="Participant à la version bêta">Bêta</span></figcaption>
 <blockquote>Le dashboard pour gérer les publicités me faisait peur ; là, il me fait beaucoup moins peur.</blockquote>
+<button type="button" class="mk-tq-more" aria-expanded="false" tabindex="-1" hidden><span>Lire la suite</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
 </figure>
 
 <figure class="mk-tq" aria-hidden="true">
-<figcaption><span class="mk-tq-av" aria-hidden="true">SA</span><span class="mk-tq-who"><b>Safouane A.</b></span><span class="mk-tq-beta">Version bêta</span></figcaption>
+<figcaption><span class="mk-tq-av" aria-hidden="true">SA</span><span class="mk-tq-who"><b>Safouane A.</b></span><span class="mk-tq-beta" title="Participant à la version bêta">Bêta</span></figcaption>
 <blockquote>Je trouve super arrangeant le fait que j'aie pu gérer mon temps comme je veux.</blockquote>
+<button type="button" class="mk-tq-more" aria-expanded="false" tabindex="-1" hidden><span>Lire la suite</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
 </figure>
 
 <figure class="mk-tq" aria-hidden="true">
-<figcaption><span class="mk-tq-av" aria-hidden="true">AM</span><span class="mk-tq-who"><b>Anouar M.</b></span><span class="mk-tq-beta">Version bêta</span></figcaption>
+<figcaption><span class="mk-tq-av" aria-hidden="true">AM</span><span class="mk-tq-who"><b>Anouar M.</b></span><span class="mk-tq-beta" title="Participant à la version bêta">Bêta</span></figcaption>
 <blockquote>Je recommande la formation à tous les entrepreneurs qui ne veulent plus perdre leur argent bêtement.</blockquote>
+<button type="button" class="mk-tq-more" aria-expanded="false" tabindex="-1" hidden><span>Lire la suite</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
 </figure>
 </div>
 </div>
@@ -1305,12 +1333,35 @@ Offre de lancement : <strong style="font-weight: 700;">-10 % pour les 10 premiè
   var btn = document.querySelector("[data-tq-pause]");
   var track = document.querySelector(".mk-track");
   if (!btn || !track) return;
+  /* Le défilement s'arrête si l'utilisateur a mis pause ou si un avis est déplié. */
+  function sync() {
+    track.classList.toggle("is-paused", btn.getAttribute("aria-pressed") === "true" || !!track.querySelector(".mk-tq.is-open"));
+  }
   btn.addEventListener("click", function () {
     var paused = btn.getAttribute("aria-pressed") !== "true";
     btn.setAttribute("aria-pressed", paused ? "true" : "false");
     btn.setAttribute("aria-label", paused ? "Relancer le défilement des avis" : "Mettre en pause le défilement des avis");
-    track.classList.toggle("is-paused", paused);
+    sync();
   });
+  /* « Lire la suite » : n'apparaît que sur les avis coupés, et déplie la carte. */
+  function check() {
+    track.querySelectorAll(".mk-tq").forEach(function (f) {
+      var q = f.querySelector("blockquote"), b = f.querySelector(".mk-tq-more");
+      if (b && !f.classList.contains("is-open")) b.hidden = q.scrollHeight <= q.clientHeight + 1;
+    });
+  }
+  track.addEventListener("click", function (e) {
+    var b = e.target.closest(".mk-tq-more");
+    if (!b) return;
+    var f = b.closest(".mk-tq"), open = !f.classList.contains("is-open");
+    f.classList.toggle("is-open", open);
+    b.setAttribute("aria-expanded", open ? "true" : "false");
+    b.querySelector("span").textContent = open ? "Réduire" : "Lire la suite";
+    sync();
+  });
+  check();
+  window.addEventListener("resize", check);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(check);
 })();
 
 /* Carrousels mobiles (Pour qui, extraits) : on glisse au doigt, et les flèches
