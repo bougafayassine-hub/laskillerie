@@ -17,6 +17,7 @@ public/               dossier publié par Netlify
   blog/carte-refusee-meta-ads-maroc.html  article : carte refusée sur Meta Ads au Maroc
   blog/glossaire-meta-ads-debutant.html  article : glossaire Meta Ads (36 termes, une ancre par terme)
   blog/metier-sans-diplome-qui-rapporte.html  article : métiers sans diplôme qui rapportent (salaires 2026)
+  blog/comment-choisir-formation-meta-ads.html  article : comment choisir une formation Meta Ads (7 critères)
   blog/modele-article.html  modèle d'article de blog (non indexé)
   assets/img/blog/    images des articles (captures en WebP, image de partage 1200 × 675 en JPG)
   robots.txt, sitemap.xml
@@ -115,7 +116,8 @@ Pages en `.html` à la racine (`/cgv.html`, `/yassine-bougafa.html`), articles d
 
 ### Liens à ajouter quand un article sera publié
 
-- `blog/devenir-media-buyer-france.html` : dans `blog/metier-sans-diplome-qui-rapporte.html`, faire de « media buyer » (section 1, repère `À relier` dans le code) un lien vers cet article.
+- `blog/devenir-media-buyer-france.html` : dans `blog/metier-sans-diplome-qui-rapporte.html`, faire de « media buyer » (section 1, repère `À relier` dans le code) un lien vers cet article ; idem dans `blog/comment-choisir-formation-meta-ads.html` (introduction).
+- Article du cluster sur la recherche de clients (slug à définir) : dans `blog/comment-choisir-formation-meta-ads.html`, faire de « trouver des clients » (critère 6, repère `À relier`) un lien vers cet article.
 
 ### Revue trimestrielle
 
