@@ -18,6 +18,7 @@ public/               dossier publié par Netlify
   blog/glossaire-meta-ads-debutant.html  article : glossaire Meta Ads (36 termes, une ancre par terme)
   blog/metier-sans-diplome-qui-rapporte.html  article : métiers sans diplôme qui rapportent (salaires 2026)
   blog/comment-choisir-formation-meta-ads.html  article : comment choisir une formation Meta Ads (7 critères)
+  blog/formation-en-ligne-ou-presentiel.html  article : formation en ligne ou en présentiel (comparatif des 3 formats)
   blog/modele-article.html  modèle d'article de blog (non indexé)
   assets/img/blog/    images des articles (captures en WebP, image de partage 1200 × 675 en JPG)
   robots.txt, sitemap.xml
