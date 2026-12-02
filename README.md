@@ -23,6 +23,7 @@ public/               dossier publié par Netlify
   blog/roas-par-adset-vs-campagne-cbo.html  article : ROAS par adset vs ROAS global dans une CBO
   blog/ai-je-besoin-agence-meta-ads.html  article : agence, freelance ou se former pour ses pubs Facebook
   blog/combien-coute-formation-meta-ads-maroc.html  article : prix d'une formation Meta Ads au Maroc selon le format
+  blog/meta-blueprint-suffisant-facebook-ads.html  article : Meta Blueprint suffit-il pour maîtriser Facebook Ads
   blog/modele-article.html  modèle d'article de blog (non indexé)
   assets/img/blog/    images des articles (captures en WebP, image de partage 1200 × 675 en JPG)
   robots.txt, sitemap.xml
