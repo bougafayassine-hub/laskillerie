@@ -21,6 +21,7 @@ public/               dossier publié par Netlify
   blog/formation-en-ligne-ou-presentiel.html  article : formation en ligne ou en présentiel (comparatif des 3 formats)
   blog/tofu-mofu-bofu-meta-separer-campagnes.html  article : TOFU, MOFU, BOFU sur Meta, séparer ou consolider ses campagnes
   blog/roas-par-adset-vs-campagne-cbo.html  article : ROAS par adset vs ROAS global dans une CBO
+  blog/ai-je-besoin-agence-meta-ads.html  article : agence, freelance ou se former pour ses pubs Facebook
   blog/modele-article.html  modèle d'article de blog (non indexé)
   assets/img/blog/    images des articles (captures en WebP, image de partage 1200 × 675 en JPG)
   robots.txt, sitemap.xml
