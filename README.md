@@ -19,6 +19,8 @@ public/               dossier publié par Netlify
   blog/metier-sans-diplome-qui-rapporte.html  article : métiers sans diplôme qui rapportent (salaires 2026)
   blog/comment-choisir-formation-meta-ads.html  article : comment choisir une formation Meta Ads (7 critères)
   blog/formation-en-ligne-ou-presentiel.html  article : formation en ligne ou en présentiel (comparatif des 3 formats)
+  blog/tofu-mofu-bofu-meta-separer-campagnes.html  article : TOFU, MOFU, BOFU sur Meta, séparer ou consolider ses campagnes
+  blog/roas-par-adset-vs-campagne-cbo.html  article : ROAS par adset vs ROAS global dans une CBO
   blog/modele-article.html  modèle d'article de blog (non indexé)
   assets/img/blog/    images des articles (captures en WebP, image de partage 1200 × 675 en JPG)
   robots.txt, sitemap.xml
