@@ -13,6 +13,9 @@ public/               dossier publié par Netlify
   confidentialite.html  politique de confidentialité (loi 09-08 / RGPD)
   mentions-legales.html mentions légales (éditeur, hébergeur)
   yassine-bougafa.html  page auteur du formateur (EEAT)
+  formation-meta-ads-ecommerce.html  page « Formation Meta Ads e-commerce » (public e-commerçants)
+  formation-meta-ads-entrepreneurs.html  page « Formation Meta Ads pour entrepreneurs » (public entrepreneurs et dirigeants)
+  formation-media-buyer-maroc.html  page « Formation media buying au Maroc » (public freelances et futurs media buyers)
   blog.html           liste des articles du blog
   blog/carte-refusee-meta-ads-maroc.html  article : carte refusée sur Meta Ads au Maroc
   blog/glossaire-meta-ads-debutant.html  article : glossaire Meta Ads (36 termes, une ancre par terme)
