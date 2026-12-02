@@ -227,7 +227,7 @@ a{transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease
 a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;box-shadow:0 0 0 2px var(--d-bg)}
 @keyframes mkscroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .mk-track{animation:mkscroll 95s linear infinite}
-.mk-track:hover{animation-play-state:paused}
+@media (hover: hover){.mk-track:hover{animation-play-state:paused}}
 @keyframes mkrise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 .mk-rise{animation:mkrise .7s cubic-bezier(.2,.7,.2,1) both}
 /* Hero : sur téléphone et tablette, la vidéo passe sous le badge Trustpilot, avant « Méthode terrain » et les boutons */
@@ -296,7 +296,9 @@ body{background:#FBF8F3}
 .mk-tq-pause .i-play{display:none}
 .mk-tq-pause[aria-pressed="true"] .i-play{display:block}
 .mk-tq-pause[aria-pressed="true"] .i-pause{display:none}
-.mk-track.is-paused,.mk-track:focus-within{animation-play-state:paused}
+.mk-track.is-paused{animation-play-state:paused}
+/* Pause au clavier seulement : un clic ou un appui sur « Lire la suite » ne bloque plus le défilement */
+.mk-track:has(:focus-visible){animation-play-state:paused}
 @media (prefers-reduced-motion: reduce){.mk-tq-pause{display:none}}
 /* Badge Trustpilot du hero */
 .mk-tp{display:inline-flex;align-items:center;gap:5px;padding-right:10px;border-right:1px solid var(--d-line2);font-size:14px;font-weight:700;letter-spacing:-.01em;line-height:1;color:var(--d-ink)}
@@ -636,11 +638,11 @@ Offre de lancement : <strong style="font-weight: 700;">-10 % pour les 10 premiè
 <article class="mk-dcard" style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 14px; padding: clamp(18px, 2.4vw, 26px); border-radius: 20px; background: var(--d-card); border: 1px solid var(--d-line2);">
 <div style="display: flex; align-items: center; gap: 12px;"><span style="font-family: Archivo, Inter, sans-serif; font-weight: 800; font-size: 15px; color: var(--d-accent);">03</span><span style="font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--d-soft);">Avant la première pub</span></div>
 <h3 style="margin: 0; font-family: Archivo, Inter, sans-serif; font-weight: 800; font-size: clamp(20px, 1.8vw, 24px); line-height: 1.2; letter-spacing: -0.01em; color: var(--d-ink);">Votre offre validée avant de dépenser un centime</h3>
-<p style="margin: 0; font-size: 15px; color: var(--d-text);">Avant de lancer une campagne, il y a des points à vérifier sur votre offre. On vous le dit rarement : la plupart des formations vous jettent directement dans le bain.</p>
+<p style="margin: 0; font-size: 15px; color: var(--d-text);">Avant de lancer une campagne, on pose les bases : les principes du marketing, puis une offre qui tient la route. On vous le dit rarement : la plupart des formations vous jettent directement dans le bain.</p>
 <p style="margin: 0; font-size: 15px; color: var(--d-text);">Pourtant, beaucoup de pubs échouent à cause d'un problème d'offre, pas de la pub elle-même.</p>
 <ul style="list-style: none; margin: auto 0 0; padding: 0; display: flex; flex-direction: column; gap: 8px;">
-<li style="display: flex; gap: 12px; align-items: center; padding: 10px 12px; border-radius: 12px; background: var(--d-bg);"><span style="flex: none; width: 34px; height: 34px; border-radius: 10px; background: var(--d-card); color: var(--d-accent); display: flex; align-items: center; justify-content: center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h12"></path><path d="M12 6l6 6-6 6"></path></svg></span><div style="min-width: 0;"><div style="font-size: 14px; font-weight: 600; color: var(--d-ink);">Votre promesse</div><div style="font-size: 13px; line-height: 1.45; color: var(--d-soft);">Ce que le client obtient, compris en quelques secondes.</div></div></li>
-<li style="display: flex; gap: 12px; align-items: center; padding: 10px 12px; border-radius: 12px; background: var(--d-bg);"><span style="flex: none; width: 34px; height: 34px; border-radius: 10px; background: var(--d-card); color: var(--d-accent); display: flex; align-items: center; justify-content: center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"></path><circle cx="7.5" cy="7.5" r="1.5"></circle></svg></span><div style="min-width: 0;"><div style="font-size: 14px; font-weight: 600; color: var(--d-ink);">Votre prix</div><div style="font-size: 13px; line-height: 1.45; color: var(--d-soft);">Cohérent avec ce que vous proposez et avec votre marché.</div></div></li>
+<li style="display: flex; gap: 12px; align-items: center; padding: 10px 12px; border-radius: 12px; background: var(--d-bg);"><span style="flex: none; width: 34px; height: 34px; border-radius: 10px; background: var(--d-card); color: var(--d-accent); display: flex; align-items: center; justify-content: center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5-8 4.5-8-4.5z"></path><path d="M4 12l8 4.5 8-4.5"></path><path d="M4 16.5l8 4.5 8-4.5"></path></svg></span><div style="min-width: 0;"><div style="font-size: 14px; font-weight: 600; color: var(--d-ink);">Les fondamentaux du marketing</div><div style="font-size: 13px; line-height: 1.45; color: var(--d-soft);">Les principes qui font la performance d'une campagne, avant même la première pub.</div></div></li>
+<li style="display: flex; gap: 12px; align-items: center; padding: 10px 12px; border-radius: 12px; background: var(--d-bg);"><span style="flex: none; width: 34px; height: 34px; border-radius: 10px; background: var(--d-card); color: var(--d-accent); display: flex; align-items: center; justify-content: center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"></path><circle cx="7.5" cy="7.5" r="1.5"></circle></svg></span><div style="min-width: 0;"><div style="font-size: 14px; font-weight: 600; color: var(--d-ink);">Une offre qui donne envie</div><div style="font-size: 13px; line-height: 1.45; color: var(--d-soft);">Valeur perçue et prix : une offre sur laquelle on a envie de cliquer, de s'inscrire ou d'acheter.</div></div></li>
 </ul>
 </article>
 
@@ -1357,6 +1359,7 @@ Offre de lancement : <strong style="font-weight: 700;">-10 % pour les 10 premiè
     f.classList.toggle("is-open", open);
     b.setAttribute("aria-expanded", open ? "true" : "false");
     b.querySelector("span").textContent = open ? "Réduire" : "Lire la suite";
+    if (!open && e.detail) b.blur(); /* clic souris ou appui : on rend la main au défilement */
     sync();
   });
   check();
